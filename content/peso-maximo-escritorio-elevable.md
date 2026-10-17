@@ -30,6 +30,8 @@ Pesos aproximados de lo más habitual. Si tienes la ficha de tu equipo, usa el d
 | Tablero de aglomerado de 120 × 60 cm | 12-18 kg |
 | Tablero de madera maciza de 160 × 80 cm | 25-40 kg |
 
+Si aún no has elegido tablero, en [qué tablero elegir para un escritorio elevable](/tablero-escritorio-elevable) comparamos materiales y grosores.
+
 ## Un ejemplo de cálculo
 
 Puesto con dos monitores de 27" en brazo, portátil y accesorios, sobre un tablero de aglomerado de 140 × 70 cm:

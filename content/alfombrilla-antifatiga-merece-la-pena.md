@@ -36,7 +36,7 @@ Algunos modelos tienen zonas elevadas, bultos o bordes para apoyar el pie en dis
 
 - **Dejar la silla de ruedas encima.** Las ruedas marcan y deforman la espuma. Aparta la alfombrilla cuando trabajes sentado.
 - **Usarla descalzo sobre una superficie que no está pensada para ello.** Lee las indicaciones del fabricante; muchas están pensadas para usar con calzado.
-- **Pensar que permite estar de pie todo el día.** Estar de pie muchas horas seguidas tampoco es bueno. La clave sigue siendo alternar, como explicamos en la [guía de postura](/postura-correcta-ordenador).
+- **Pensar que permite estar de pie todo el día.** Estar de pie muchas horas seguidas tampoco es bueno. La clave sigue siendo alternar: mira [cuánto tiempo estar de pie](/cuanto-tiempo-de-pie-escritorio-elevable) y la [guía de postura](/postura-correcta-ordenador).
 
 ## ¿Y el calzado?
 

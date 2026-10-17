@@ -48,7 +48,7 @@ Dos monitores de 24" juntos ocupan unos 110 cm, así que un tablero de 100 cm se
 
 ## ¿Y un escritorio de esquina?
 
-Los escritorios elevables en forma de L aprovechan muy bien las esquinas, pero necesitan tres patas (y tres motores en los modelos eléctricos) y son bastante más caros. Si tu esquina permite un escritorio recto de 120 cm, suele ser mejor inversión.
+Los escritorios elevables en forma de L aprovechan muy bien las esquinas, pero necesitan tres patas (y tres motores en los modelos eléctricos) y son bastante más caros. Si tu esquina permite un escritorio recto de 120 cm, suele ser mejor inversión. Comparamos las opciones en [escritorio elevable en L o de esquina](/escritorio-elevable-esquina-l).
 
 [Ver escritorios elevables de 100 a 120 cm](amazon:escritorio elevable eléctrico 120x60 "boton")
 

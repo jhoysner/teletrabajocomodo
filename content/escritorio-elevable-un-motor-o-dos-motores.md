@@ -43,7 +43,7 @@ Pasar de sentado a de pie supone mover unos 40 cm. A 25 mm/s son unos 16 segundo
 
 ### Estabilidad: no depende solo de los motores
 
-El tembleque al escribir de pie viene sobre todo de la **estructura**: patas de tres tramos (más recorrido, pero algo más de juego), travesaños, calidad de las guías y anchura de los pies. Un buen escritorio de un motor puede ser más estable que uno malo de dos. Aun así, los modelos de dos motores suelen tener estructuras más robustas porque se venden en una gama más alta.
+El tembleque al escribir de pie viene sobre todo de la **estructura**: patas de tres tramos (más recorrido, pero algo más de juego), travesaños, calidad de las guías y anchura de los pies. Un buen escritorio de un motor puede ser más estable que uno malo de dos. Aun así, los modelos de dos motores suelen tener estructuras más robustas porque se venden en una gama más alta. Si el tuyo ya se mueve, mira [por qué tiembla un escritorio elevable](/escritorio-elevable-tiembla).
 
 ## Cómo decidir según lo que vas a poner encima
 
