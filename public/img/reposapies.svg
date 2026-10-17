@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="400" fill="#EEF2F4"/>
+  <g font-size="17" font-weight="700" fill="#18283A">
+    <text x="40" y="40">Sin reposapiés</text>
+    <text x="390" y="40">Con reposapiés</text>
+  </g>
+  <line x1="360" y1="60" x2="360" y2="370" stroke="#C9D3DC" stroke-width="2"/>
+  <!-- Escena sin -->
+  <g>
+    <line x1="30" y1="360" x2="340" y2="360" stroke="#18283A" stroke-width="2"/>
+    <rect x="210" y="160" width="130" height="9" fill="#C9D3DC" stroke="#18283A" stroke-width="2"/>
+    <rect x="70" y="214" width="110" height="11" rx="5" fill="#2B5C9E"/>
+    <line x1="125" y1="225" x2="125" y2="330" stroke="#2B5C9E" stroke-width="6"/>
+    <line x1="85" y1="332" x2="165" y2="332" stroke="#2B5C9E" stroke-width="5" stroke-linecap="round"/>
+    <g stroke="#18283A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="92" y1="204" x2="98" y2="100"/>
+      <line x1="92" y1="204" x2="186" y2="204"/>
+      <line x1="186" y1="204" x2="190" y2="300"/>
+      <line x1="98" y1="104" x2="102" y2="158"/><line x1="102" y1="158" x2="218" y2="156"/>
+    </g>
+    <line x1="190" y1="308" x2="220" y2="312" stroke="#18283A" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="104" cy="66" r="22" fill="#18283A"/>
+    <line x1="230" y1="312" x2="230" y2="360" stroke="#C0392B" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="238" y="342" font-size="13" fill="#C0392B" font-weight="700">pies colgando</text>
+    <text x="190" y="390" text-anchor="middle" font-size="13" fill="#18283A">El borde del asiento presiona los muslos</text>
+  </g>
+  <!-- Escena con -->
+  <g>
+    <line x1="380" y1="360" x2="690" y2="360" stroke="#18283A" stroke-width="2"/>
+    <rect x="560" y="160" width="130" height="9" fill="#C9D3DC" stroke="#18283A" stroke-width="2"/>
+    <rect x="420" y="214" width="110" height="11" rx="5" fill="#2B5C9E"/>
+    <line x1="475" y1="225" x2="475" y2="330" stroke="#2B5C9E" stroke-width="6"/>
+    <line x1="435" y1="332" x2="515" y2="332" stroke="#2B5C9E" stroke-width="5" stroke-linecap="round"/>
+    <g stroke="#18283A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="442" y1="204" x2="448" y2="100"/>
+      <line x1="442" y1="204" x2="536" y2="204"/>
+      <line x1="536" y1="204" x2="540" y2="300"/>
+      <line x1="448" y1="104" x2="452" y2="158"/><line x1="452" y1="158" x2="568" y2="156"/>
+    </g>
+    <line x1="540" y1="308" x2="574" y2="300" stroke="#18283A" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="454" cy="66" r="22" fill="#18283A"/>
+    <path d="M520 360 L524 318 L600 304 L604 360 Z" fill="#F2C230" stroke="#18283A" stroke-width="2" stroke-linejoin="round"/>
+    <text x="610" y="334" font-size="13" fill="#18283A" font-weight="700">reposapiés</text>
+    <text x="610" y="350" font-size="13" fill="#18283A">inclinado</text>
+    <text x="540" y="390" text-anchor="middle" font-size="13" fill="#18283A">Pies apoyados y muslos horizontales</text>
+  </g>
+</svg>

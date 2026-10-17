@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="440" fill="#EEF2F4"/>
+  <!-- suelo -->
+  <line x1="40" y1="390" x2="680" y2="390" stroke="#18283A" stroke-width="2"/>
+  <!-- escritorio -->
+  <rect x="300" y="212" width="270" height="10" rx="2" fill="#C9D3DC" stroke="#18283A" stroke-width="2"/>
+  <line x1="556" y1="222" x2="556" y2="390" stroke="#18283A" stroke-width="6" stroke-linecap="round"/>
+  <!-- teclado -->
+  <rect x="318" y="205" width="52" height="7" rx="2" fill="#18283A"/>
+  <!-- monitor -->
+  <rect x="452" y="96" width="12" height="82" rx="3" fill="#18283A"/>
+  <line x1="462" y1="178" x2="470" y2="212" stroke="#18283A" stroke-width="5" stroke-linecap="round"/>
+  <line x1="452" y1="212" x2="492" y2="212" stroke="#18283A" stroke-width="5" stroke-linecap="round"/>
+  <!-- silla -->
+  <path d="M188 150 C176 190 196 215 188 270" fill="none" stroke="#2B5C9E" stroke-width="10" stroke-linecap="round"/>
+  <rect x="188" y="268" width="120" height="12" rx="5" fill="#2B5C9E"/>
+  <line x1="248" y1="280" x2="248" y2="356" stroke="#2B5C9E" stroke-width="7"/>
+  <line x1="200" y1="358" x2="296" y2="358" stroke="#2B5C9E" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="204" cy="372" r="9" fill="#2B5C9E"/><circle cx="292" cy="372" r="9" fill="#2B5C9E"/>
+  <!-- persona -->
+  <g stroke="#18283A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="214" y1="258" x2="222" y2="150"/>
+    <line x1="214" y1="258" x2="326" y2="258"/>
+    <line x1="326" y1="258" x2="330" y2="372"/>
+  </g>
+  <g stroke="#18283A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="222" y1="152" x2="226" y2="210"/>
+    <line x1="226" y1="210" x2="330" y2="208"/>
+  </g>
+  <line x1="330" y1="384" x2="368" y2="384" stroke="#18283A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="232" cy="106" r="27" fill="#18283A"/>
+  <!-- línea de los ojos -->
+  <line x1="252" y1="100" x2="452" y2="100" stroke="#B88A00" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="250" cy="100" r="4" fill="#F2C230" stroke="#18283A" stroke-width="1.5"/>
+  <!-- distancia a la pantalla -->
+  <line x1="250" y1="62" x2="452" y2="62" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="250" y1="54" x2="250" y2="70" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="452" y1="54" x2="452" y2="70" stroke="#18283A" stroke-width="1.5"/>
+  <rect x="300" y="48" width="104" height="26" rx="4" fill="#F2C230"/>
+  <text x="352" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#18283A">50–70 cm</text>
+  <!-- ángulo codo -->
+  <path d="M226 186 A24 24 0 0 0 250 210" fill="none" stroke="#F2C230" stroke-width="4"/>
+  <text x="252" y="196" font-size="15" font-weight="700" fill="#18283A">90°</text>
+  <!-- ángulo rodilla -->
+  <path d="M302 258 A24 24 0 0 0 327 282" fill="none" stroke="#F2C230" stroke-width="4"/>
+  <!-- etiquetas -->
+  <g font-size="14" fill="#18283A">
+    <text x="478" y="96">Borde superior de la</text>
+    <text x="478" y="114">pantalla a la altura</text>
+    <text x="478" y="132">de los ojos</text>
+    <text x="584" y="206">Teclado a la</text>
+    <text x="584" y="224">altura de los codos</text>
+    <text x="388" y="320">Rodillas a la altura</text>
+    <text x="388" y="338">de la cadera</text>
+    <text x="388" y="372">Pies planos en el suelo</text>
+    <text x="40" y="132">Espalda apoyada,</text>
+    <text x="40" y="150">soporte lumbar en</text>
+    <text x="40" y="168">la curva baja</text>
+  </g>
+  <line x1="384" y1="326" x2="340" y2="268" stroke="#18283A" stroke-width="1"/>
+  <line x1="384" y1="368" x2="372" y2="382" stroke="#18283A" stroke-width="1"/>
+  <line x1="580" y1="210" x2="372" y2="206" stroke="#18283A" stroke-width="1"/>
+</svg>

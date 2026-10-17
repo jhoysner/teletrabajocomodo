@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="360" fill="#EEF2F4"/>
+  <!-- tablero -->
+  <rect x="40" y="170" width="306" height="36" fill="#C9D3DC" stroke="#18283A" stroke-width="2"/>
+  <text x="120" y="194" text-anchor="middle" font-size="14" fill="#18283A">tablero</text>
+  <!-- pinza en C -->
+  <path d="M280 164 H356 V212 H280" fill="none" stroke="#18283A" stroke-width="10" stroke-linejoin="round"/>
+  <line x1="300" y1="246" x2="300" y2="216" stroke="#2B5C9E" stroke-width="6"/>
+  <rect x="284" y="206" width="34" height="8" rx="2" fill="#2B5C9E"/>
+  <circle cx="300" cy="252" r="9" fill="#2B5C9E"/>
+  <text x="318" y="262" font-size="13" fill="#18283A">tornillo de apriete</text>
+  <!-- poste y brazo -->
+  <rect x="310" y="60" width="16" height="104" fill="#18283A"/>
+  <path d="M318 70 L420 50 L520 76" fill="none" stroke="#18283A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="518" y="38" width="12" height="80" rx="3" fill="#18283A"/>
+  <!-- cota grosor -->
+  <line x1="382" y1="170" x2="382" y2="206" stroke="#B88A00" stroke-width="2"/>
+  <line x1="374" y1="170" x2="390" y2="170" stroke="#B88A00" stroke-width="2"/>
+  <line x1="374" y1="206" x2="390" y2="206" stroke="#B88A00" stroke-width="2"/>
+  <rect x="396" y="174" width="226" height="28" rx="4" fill="#F2C230"/>
+  <text x="509" y="193" text-anchor="middle" font-size="14" font-weight="700" fill="#18283A">grosor admitido: ~10–80 mm</text>
+  <!-- avisos -->
+  <g font-size="14" fill="#18283A">
+    <text x="40" y="300" font-weight="700">Antes de montar, comprueba:</text>
+    <text x="40" y="322">• El grosor de tu tablero está dentro del rango de la pinza.</text>
+    <text x="40" y="342">• Cristal, tableros huecos o muy finos: usa placa de refuerzo o anclaje pasante.</text>
+  </g>
+  <text x="540" y="70" font-size="13" fill="#18283A">monitor</text>
+</svg>

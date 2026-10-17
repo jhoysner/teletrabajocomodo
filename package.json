@@ -1,0 +1,19 @@
+{
+  "name": "teletrabajocomodo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "npx serve .output/public"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "marked": "^18.1.1",
+    "nuxt": "^4.6.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.151.1"
+  }
+}

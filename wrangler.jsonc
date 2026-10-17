@@ -1,0 +1,9 @@
+{
+  // Cloudflare publica la carpeta generada por Nuxt como sitio estático.
+  "name": "super-haze-d098",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./.output/public",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="400" fill="#EEF2F4"/>
+  <!-- habitación -->
+  <rect x="60" y="40" width="380" height="320" fill="#FFFFFF" stroke="#18283A" stroke-width="6"/>
+  <!-- ventana en pared izquierda -->
+  <rect x="54" y="130" width="12" height="140" fill="#9CC3E6" stroke="#18283A" stroke-width="2"/>
+  <text x="28" y="205" font-size="13" fill="#18283A" transform="rotate(-90 28 205)" text-anchor="middle">ventana</text>
+  <!-- rayos de luz -->
+  <g stroke="#F2C230" stroke-width="3" stroke-linecap="round">
+    <line x1="80" y1="150" x2="170" y2="150"/><line x1="80" y1="180" x2="180" y2="180"/>
+    <line x1="80" y1="210" x2="180" y2="210"/><line x1="80" y1="240" x2="170" y2="240"/>
+  </g>
+  <!-- escritorio contra pared superior, perpendicular a la ventana -->
+  <rect x="180" y="46" width="200" height="72" fill="#C9D3DC" stroke="#18283A" stroke-width="2"/>
+  <rect x="240" y="56" width="80" height="8" rx="2" fill="#18283A"/>
+  <text x="280" y="96" text-anchor="middle" font-size="13" fill="#18283A">escritorio</text>
+  <!-- silla y persona -->
+  <circle cx="280" cy="150" r="22" fill="#2B5C9E"/>
+  <circle cx="280" cy="146" r="11" fill="#18283A"/>
+  <!-- espacio libre -->
+  <line x1="404" y1="118" x2="404" y2="210" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="396" y1="118" x2="412" y2="118" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="396" y1="210" x2="412" y2="210" stroke="#18283A" stroke-width="1.5"/>
+  <text x="410" y="236" font-size="12" fill="#18283A" text-anchor="end">70–100 cm libres</text>
+  <!-- leyenda -->
+  <g font-size="14" fill="#18283A">
+    <text x="470" y="70" font-weight="700">Bien: luz de lado</text>
+    <text x="470" y="90">La pantalla queda perpendicular</text>
+    <text x="470" y="108">a la ventana. Sin reflejos</text>
+    <text x="470" y="126">ni deslumbramientos.</text>
+    <text x="470" y="170" font-weight="700">Evita: ventana detrás</text>
+    <text x="470" y="188">de la pantalla (deslumbra).</text>
+    <text x="470" y="228" font-weight="700">Evita: ventana a tu espalda</text>
+    <text x="470" y="246">(se refleja en la pantalla).</text>
+    <text x="470" y="290" font-weight="700">Detrás de la silla</text>
+    <text x="470" y="308">Deja 70–100 cm para</text>
+    <text x="470" y="326">moverte y levantarte.</text>
+  </g>
+</svg>
