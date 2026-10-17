@@ -11,10 +11,12 @@ const slugs = readdirSync(contentDir)
 export default defineNuxtConfig({
   compatibilityDate: '2026-10-01',
   devtools: { enabled: false },
+  // Estilos incrustados en el HTML: la página se pinta sin esperar a descargar el CSS.
+  features: { inlineStyles: true },
   css: [
     '@fontsource-variable/archivo/wdth.css',
-    '@fontsource-variable/source-serif-4/opsz.css',
-    '@fontsource-variable/source-serif-4/opsz-italic.css',
+    '@fontsource-variable/source-serif-4/wght.css',
+    '@fontsource-variable/source-serif-4/wght-italic.css',
     '~/assets/main.css',
   ],
 

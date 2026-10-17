@@ -46,7 +46,7 @@ useHead({
           <source
             type="image/webp"
             srcset="/img/portada-teletrabajo-640.webp 640w, /img/portada-teletrabajo-1024.webp 1024w, /img/portada-teletrabajo-1536.webp 1536w"
-            sizes="(max-width: 820px) 100vw, 560px"
+            sizes="(max-width: 820px) 62vw, 560px"
           />
           <img
             src="/img/portada-teletrabajo-1024.jpg"
