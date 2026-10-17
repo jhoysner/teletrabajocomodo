@@ -39,6 +39,8 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    // Siempre sitio estático, aunque se compile dentro de Cloudflare (allí Nitro elegiría el modo servidor).
+    preset: 'static',
     serverAssets: [{ baseName: 'content', dir: './content' }],
     prerender: {
       crawlLinks: true,
