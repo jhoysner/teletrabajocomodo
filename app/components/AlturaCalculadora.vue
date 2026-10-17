@@ -14,6 +14,7 @@ const pos = computed(() => ((altura.value - min) / (max - min)) * 100)
 
 <template>
   <section class="calc" aria-labelledby="calc-t">
+    <div class="calc-in">
     <h2 id="calc-t">¿A qué altura va tu escritorio?</h2>
     <label for="estatura">Tu estatura</label>
     <div class="row">
@@ -40,6 +41,8 @@ const pos = computed(() => ((altura.value - min) / (max - min)) * 100)
       </div>
     </div>
 
+    </div>
+    <div class="calc-out">
     <div class="results" aria-live="polite">
       <div><strong>{{ asiento }} cm</strong><span>altura del asiento de la silla</span></div>
       <div><strong>{{ sentado }} cm</strong><span>escritorio trabajando sentado</span></div>
@@ -49,5 +52,6 @@ const pos = computed(() => ((altura.value - min) / (max - min)) * 100)
       Son valores orientativos (±2 cm). Afínalos con la regla de los codos a 90°:
       <NuxtLink to="/altura-escritorio-segun-estatura">tabla completa por estatura</NuxtLink>.
     </p>
+    </div>
   </section>
 </template>

@@ -34,13 +34,33 @@ useHead({
   <div>
     <section class="hero">
       <div class="wrap">
-        <div>
+        <div class="hero-text">
           <h1>Tu puesto de trabajo en casa, a la medida de tu cuerpo</h1>
           <p class="lead">
             Alturas, escritorios elevables, sillas y brazos de monitor explicados con centímetros, no con adjetivos.
             Para que compres una vez y aciertes.
           </p>
+          <a class="hero-cta" href="#calculadora">Calcula la altura de tu escritorio</a>
         </div>
+        <picture class="hero-img">
+          <source
+            type="image/webp"
+            srcset="/img/portada-teletrabajo-640.webp 640w, /img/portada-teletrabajo-1024.webp 1024w, /img/portada-teletrabajo-1536.webp 1536w"
+            sizes="(max-width: 820px) 100vw, 560px"
+          />
+          <img
+            src="/img/portada-teletrabajo-1024.jpg"
+            alt="Persona teletrabajando en casa sentada en una silla ergonómica con la espalda apoyada, los pies en el suelo y el monitor a la altura de los ojos"
+            width="1536"
+            height="1024"
+            fetchpriority="high"
+          />
+        </picture>
+      </div>
+    </section>
+
+    <section id="calculadora" class="calc-band">
+      <div class="wrap">
         <AlturaCalculadora />
       </div>
     </section>
