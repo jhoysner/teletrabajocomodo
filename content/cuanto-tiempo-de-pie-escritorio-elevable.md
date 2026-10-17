@@ -18,6 +18,8 @@ Comprar un escritorio elevable no significa que haya que pasar el día de pie. D
 
 No existe un número oficial único, pero estas son dos pautas muy citadas que pueden servirte de referencia:
 
+<figure class="ilustracion"><a href="/img/pauta-20-8-2.svg" target="_blank"><img src="/img/pauta-20-8-2.svg" alt="Barra de 30 minutos dividida en 20 minutos sentado, 8 minutos de pie y 2 minutos de movimiento" width="720" height="300" loading="lazy" decoding="async"></a><figcaption>La pauta 20-8-2: una referencia sencilla para alternar posturas.</figcaption></figure>
+
 - **Pauta 20-8-2:** en cada media hora, unos 20 minutos sentado, 8 de pie y 2 moviéndote (estirarte, caminar un poco). Es una forma sencilla de no quedarte fijo en una postura.
 - **Ir aumentando poco a poco:** algunas recomendaciones de expertos para trabajo de oficina proponen llegar a acumular unas dos horas al día de pie o en movimiento durante la jornada, e ir subiendo con el tiempo, sin pasar a estar de pie toda la jornada.
 

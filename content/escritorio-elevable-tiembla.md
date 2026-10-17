@@ -22,6 +22,8 @@ Es la queja más habitual de quien estrena un escritorio elevable: sentado va pe
 
 Las patas de un escritorio elevable son tubos que se deslizan unos dentro de otros. Cuanto más extendidas están, más palanca hace cualquier movimiento en el tablero. Por eso un escritorio que se ve firme a 72 cm puede balancearse a 115 cm. Es física, no un defecto, pero la estructura y el montaje deciden si ese balanceo es imperceptible o molesto.
 
+<figure class="ilustracion"><a href="/img/escritorio-tiembla.svg" target="_blank"><img src="/img/escritorio-tiembla.svg" alt="Escritorio elevable a altura de mesa y a altura de pie, con las patas extendidas que amplifican el balanceo, y los puntos a revisar: tornillos de las uniones y tacos niveladores de los pies" width="720" height="400" loading="lazy" decoding="async"></a><figcaption>Con las patas extendidas, cualquier holgura se nota más: revisa tornillos y tacos.</figcaption></figure>
+
 ## Las causas más comunes
 
 ### 1. Tornillos que se aflojan

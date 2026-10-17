@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="300" fill="#EEF2F4"/>
+  <text x="40" y="44" font-size="18" font-weight="700" fill="#18283A">Cada media hora, una referencia: 20 · 8 · 2</text>
+  <!-- barra de 30 minutos, 640 px => 21.33 px/min -->
+  <rect x="40" y="90" width="427" height="64" fill="#2B5C9E"/>
+  <rect x="467" y="90" width="171" height="64" fill="#F2C230"/>
+  <rect x="638" y="90" width="42" height="64" fill="#18283A"/>
+  <text x="253" y="130" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">20 min sentado</text>
+  <text x="552" y="130" text-anchor="middle" font-size="18" font-weight="700" fill="#18283A">8 min de pie</text>
+  <text x="659" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+  <!-- escala -->
+  <g stroke="#18283A" stroke-width="1.5">
+    <line x1="40" y1="164" x2="680" y2="164"/>
+    <line x1="40" y1="160" x2="40" y2="172"/><line x1="253" y1="160" x2="253" y2="172"/>
+    <line x1="467" y1="160" x2="467" y2="172"/><line x1="680" y1="160" x2="680" y2="172"/>
+  </g>
+  <g font-size="13" fill="#18283A" text-anchor="middle">
+    <text x="40" y="190">0</text><text x="253" y="190">10</text><text x="467" y="190">20</text><text x="680" y="190">30 min</text>
+  </g>
+  <g font-size="14" fill="#18283A">
+    <text x="40" y="236">Los 2 últimos minutos, muévete: estírate, camina, rellena el vaso de agua.</text>
+    <text x="40" y="258">Es una pauta orientativa: lo importante es no pasar mucho tiempo seguido en la misma postura.</text>
+  </g>
+</svg>

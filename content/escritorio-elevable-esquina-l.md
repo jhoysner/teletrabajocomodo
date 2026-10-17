@@ -18,6 +18,8 @@ Los escritorios en forma de L aprovechan muy bien las esquinas y dan mucha super
 
 Las medidas varían mucho entre modelos, pero un escritorio en L típico tiene un ala principal de unos 140-180 cm y un ala lateral de unos 100-120 cm, con un fondo de 60-70 cm en cada lado. Antes de comprar:
 
+<figure class="ilustracion"><a href="/img/escritorio-l-plano.svg" target="_blank"><img src="/img/escritorio-l-plano.svg" alt="Plano de un escritorio elevable en forma de L en una esquina, con ala principal de 140 a 180 cm, ala lateral de 100 a 120 cm, fondo de 60 a 70 cm y tres patas con motor" width="720" height="420" loading="lazy" decoding="async"></a><figcaption>Medidas típicas de un escritorio en L y posición de sus tres motores.</figcaption></figure>
+
 - **Mide las dos paredes** de la esquina y resta unos centímetros para rodapiés, enchufes y para que no roce al subir.
 - **Comprueba ventanas, radiadores y alféizares** en ambos lados: al subir el escritorio, el tablero no debe chocar con nada.
 - **Deja espacio para la silla** detrás de la esquina interior, que es donde te sentarás.

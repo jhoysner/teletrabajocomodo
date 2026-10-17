@@ -22,6 +22,8 @@ Muchos escritorios elevables se venden como **estructura sin tablero**. Es una b
 
 Cada estructura indica el **ancho mínimo y máximo de tablero** que admite (suele ser telescópica, se alarga o acorta). Un tablero demasiado corto no cubre los soportes; uno demasiado largo vuela por los lados y vibra más. Mira esa cifra antes que nada.
 
+<figure class="ilustracion"><a href="/img/tablero-medidas.svg" target="_blank"><img src="/img/tablero-medidas.svg" alt="Vista superior de un tablero de escritorio de 120 a 160 cm de ancho y 60 a 80 cm de fondo sobre una estructura telescópica, con un grosor de 18 a 30 mm" width="720" height="380" loading="lazy" decoding="async"></a><figcaption>Medidas habituales de tablero y su relación con la estructura.</figcaption></figure>
+
 El **fondo** importa para la distancia a la pantalla: con menos de 60 cm, el monitor queda demasiado cerca de los ojos. Te lo explicamos en [escritorios elevables para espacios pequeños](/escritorio-elevable-espacio-pequeno).
 
 ## 2. Grosor: ni muy fino ni innecesariamente grueso

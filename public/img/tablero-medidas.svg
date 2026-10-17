@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="380" fill="#EEF2F4"/>
+  <!-- tablero en perspectiva sencilla (vista superior) -->
+  <rect x="60" y="70" width="420" height="190" rx="4" fill="#E9D8BC" stroke="#18283A" stroke-width="2"/>
+  <!-- estructura vista desde arriba (debajo, en discontinuo) -->
+  <rect x="110" y="90" width="320" height="150" fill="none" stroke="#2B5C9E" stroke-width="2" stroke-dasharray="7 5"/>
+  <line x1="110" y1="165" x2="430" y2="165" stroke="#2B5C9E" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="270" y="158" text-anchor="middle" font-size="12" fill="#2B5C9E">estructura (telescópica)</text>
+  <!-- cotas -->
+  <line x1="60" y1="290" x2="480" y2="290" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="60" y1="282" x2="60" y2="298" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="480" y1="282" x2="480" y2="298" stroke="#18283A" stroke-width="1.5"/>
+  <rect x="210" y="277" width="120" height="26" rx="4" fill="#F2C230"/>
+  <text x="270" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#18283A">120–160 cm</text>
+  <line x1="500" y1="70" x2="500" y2="260" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="492" y1="70" x2="508" y2="70" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="492" y1="260" x2="508" y2="260" stroke="#18283A" stroke-width="1.5"/>
+  <rect x="512" y="152" width="92" height="26" rx="4" fill="#F2C230"/>
+  <text x="558" y="170" text-anchor="middle" font-size="14" font-weight="700" fill="#18283A">60–80 cm</text>
+  <!-- detalle grosor -->
+  <rect x="560" y="250" width="120" height="22" fill="#E9D8BC" stroke="#18283A" stroke-width="2"/>
+  <line x1="690" y1="250" x2="690" y2="272" stroke="#B88A00" stroke-width="2"/>
+  <line x1="684" y1="250" x2="696" y2="250" stroke="#B88A00" stroke-width="2"/>
+  <line x1="684" y1="272" x2="696" y2="272" stroke="#B88A00" stroke-width="2"/>
+  <text x="560" y="240" font-size="13" fill="#18283A" font-weight="700">Grosor: 18–30 mm</text>
+  <g font-size="13" fill="#18283A">
+    <text x="60" y="334">El tablero debe quedar dentro del ancho mínimo y máximo que admite la estructura,</text>
+    <text x="60" y="352">sin sobresalir mucho por los lados de las patas.</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="420" fill="#EEF2F4"/>
+  <!-- paredes -->
+  <path d="M40 40 H520 M40 40 V380" stroke="#18283A" stroke-width="8" fill="none" stroke-linecap="square"/>
+  <!-- escritorio en L -->
+  <path d="M48 48 H468 V188 H198 V368 H48 Z" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <!-- patas / motores -->
+  <g fill="#2B5C9E">
+    <rect x="62" y="62" width="34" height="34" rx="4"/>
+    <rect x="420" y="140" width="34" height="34" rx="4"/>
+    <rect x="62" y="320" width="34" height="34" rx="4"/>
+  </g>
+  <g font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="79" y="84">M</text><text x="437" y="162">M</text><text x="79" y="342">M</text>
+  </g>
+  <!-- monitor y silla -->
+  <rect x="150" y="60" width="110" height="10" rx="2" fill="#18283A"/>
+  <circle cx="232" cy="240" r="30" fill="#2B5C9E" opacity="0.85"/>
+  <circle cx="232" cy="236" r="14" fill="#18283A"/>
+  <!-- cotas -->
+  <line x1="48" y1="20" x2="468" y2="20" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="48" y1="13" x2="48" y2="27" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="468" y1="13" x2="468" y2="27" stroke="#18283A" stroke-width="1.5"/>
+  <rect x="200" y="8" width="116" height="24" rx="4" fill="#F2C230"/>
+  <text x="258" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#18283A">ala: 140–180 cm</text>
+  <line x1="20" y1="48" x2="20" y2="368" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="13" y1="48" x2="27" y2="48" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="13" y1="368" x2="27" y2="368" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="490" y1="48" x2="490" y2="188" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="483" y1="48" x2="497" y2="48" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="483" y1="188" x2="497" y2="188" stroke="#18283A" stroke-width="1.5"/>
+  <text x="498" y="124" font-size="13" font-weight="700" fill="#18283A">fondo 60–70 cm</text>
+  <!-- leyenda -->
+  <g font-size="14" fill="#18283A">
+    <text x="300" y="250" font-weight="700">Tres patas, normalmente</text>
+    <text x="300" y="268" font-weight="700">tres motores</text>
+    <text x="300" y="300">Ala lateral: 100–120 cm.</text>
+    <text x="300" y="320">Comprueba si se puede montar</text>
+    <text x="300" y="338">a izquierda o derecha.</text>
+    <text x="300" y="370">Todo el tablero sube a la vez.</text>
+  </g>
+  <text x="150" y="290" font-size="12" font-weight="700" fill="#18283A" transform="rotate(-90 150 290)" text-anchor="middle">ala lateral: 100–120 cm</text>
+</svg>
