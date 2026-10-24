@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="380" fill="#EEF2F4"/>
+  <text x="40" y="42" font-size="17" font-weight="700" fill="#18283A">Suma todo lo que va encima, tablero incluido</text>
+  <!-- escritorio -->
+  <rect x="60" y="214" width="380" height="16" rx="2" fill="#E9D8BC" stroke="#18283A" stroke-width="2"/>
+  <rect x="100" y="230" width="24" height="110" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <rect x="376" y="230" width="24" height="110" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <line x1="80" y1="342" x2="144" y2="342" stroke="#18283A" stroke-width="7" stroke-linecap="round"/>
+  <line x1="356" y1="342" x2="420" y2="342" stroke="#18283A" stroke-width="7" stroke-linecap="round"/>
+  <!-- objetos -->
+  <rect x="96" y="118" width="120" height="74" rx="3" fill="#18283A"/>
+  <rect x="226" y="118" width="120" height="74" rx="3" fill="#18283A"/>
+  <line x1="221" y1="192" x2="221" y2="214" stroke="#18283A" stroke-width="6"/>
+  <rect x="192" y="208" width="58" height="6" fill="#18283A"/>
+  <rect x="356" y="160" width="56" height="54" rx="3" fill="#C9D3DC" stroke="#18283A" stroke-width="1.5"/>
+  <!-- etiquetas de peso -->
+  <g font-size="12" font-weight="700" fill="#18283A" text-anchor="middle">
+    <rect x="120" y="92" width="72" height="22" rx="4" fill="#F2C230"/><text x="156" y="107">5 kg</text>
+    <rect x="250" y="92" width="72" height="22" rx="4" fill="#F2C230"/><text x="286" y="107">5 kg</text>
+    <rect x="186" y="236" width="70" height="22" rx="4" fill="#F2C230"/><text x="221" y="251">brazo 5 kg</text>
+    <rect x="348" y="134" width="72" height="22" rx="4" fill="#F2C230"/><text x="384" y="149">5 kg</text>
+    <rect x="150" y="276" width="124" height="22" rx="4" fill="#F2C230"/><text x="212" y="291">tablero 20 kg</text>
+  </g>
+  <!-- total -->
+  <rect x="480" y="96" width="200" height="232" rx="6" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <g font-size="14" fill="#18283A">
+    <text x="500" y="126">2 monitores 27"</text><text x="660" y="126" text-anchor="end">10 kg</text>
+    <text x="500" y="150">Brazo doble</text><text x="660" y="150" text-anchor="end">5 kg</text>
+    <text x="500" y="174">Portátil y extras</text><text x="660" y="174" text-anchor="end">5 kg</text>
+    <text x="500" y="198">Tablero 140 × 70</text><text x="660" y="198" text-anchor="end">20 kg</text>
+  </g>
+  <line x1="500" y1="212" x2="660" y2="212" stroke="#18283A" stroke-width="1.5"/>
+  <text x="500" y="236" font-size="15" font-weight="700" fill="#18283A">Total</text>
+  <text x="660" y="236" font-size="15" font-weight="700" fill="#18283A" text-anchor="end">40 kg</text>
+  <rect x="496" y="254" width="168" height="56" rx="4" fill="#2B5C9E"/>
+  <text x="580" y="276" font-size="13" fill="#FFFFFF" text-anchor="middle">+30 % de margen</text>
+  <text x="580" y="298" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">busca ≥ 52 kg</text>
+</svg>

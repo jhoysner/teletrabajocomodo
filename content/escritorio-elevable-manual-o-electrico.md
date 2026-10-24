@@ -3,6 +3,7 @@ title: Escritorio elevable manual o eléctrico, diferencias reales
 description: Manivela, pistón de gas o motor eléctrico. Qué tipo de escritorio regulable te conviene según cuántas veces al día cambiarás de altura y cuánto peso pondrás encima.
 category: escritorios
 tipo: articulo
+image: /img/manual-vs-electrico.svg
 orden: 3
 date: 2026-10-16
 ---
@@ -20,6 +21,8 @@ Un escritorio regulable solo sirve si de verdad lo regulas. Esa es la clave para
 ## Los tres tipos de escritorio regulable
 
 ### Manual de manivela
+
+<figure class="ilustracion"><a href="/img/manual-vs-electrico.svg" target="_blank"><img src="/img/manual-vs-electrico.svg" alt="Comparación entre un escritorio de manivela, que necesita decenas de vueltas, y uno eléctrico con botones de memoria que cambia de altura en 10 a 20 segundos" width="720" height="360" loading="lazy" decoding="async"></a><figcaption>Manivela para ajustar una vez; eléctrico para alternar a diario.</figcaption></figure>
 
 Giras una manivela y un mecanismo de tornillo sube o baja el tablero. Es barato, no necesita enchufe y aguanta bastante peso. El inconveniente es el tiempo: pasar de sentado a de pie puede llevar decenas de vueltas de manivela. Mucha gente empieza alternando y, a la semana, lo deja fijo en una altura.
 
@@ -50,6 +53,8 @@ Si en cambio tu problema es que las mesas normales no se ajustan a ti (mides 1,5
 ## Si eliges eléctrico
 
 Tendrás que decidir entre uno o dos motores. Lo explicamos en [escritorio elevable de un motor o de dos motores](/escritorio-elevable-un-motor-o-dos-motores). Y si tu espacio es reducido, mira también [escritorios elevables para espacios pequeños](/escritorio-elevable-espacio-pequeno).
+
+<div class="para-quien elige"><div class="opcion"><p class="pq-t">Elige manivela si…</p><ul><li>Lo vas a ajustar una vez y dejarlo así.</li><li>Tu estatura no encaja con las mesas estándar.</li><li>No tienes un enchufe cerca.</li></ul></div><div class="opcion"><p class="pq-t">Elige eléctrico si…</p><ul><li>Quieres alternar sentado y de pie varias veces al día.</li><li>Te interesan las memorias de altura.</li><li>Lo compartes con alguien de otra estatura y lo cambiáis a diario.</li></ul></div></div>
 
 [Ver escritorios elevables eléctricos](amazon:escritorio elevable eléctrico con memoria "boton")
 

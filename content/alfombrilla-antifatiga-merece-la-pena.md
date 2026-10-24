@@ -3,6 +3,7 @@ title: Alfombrilla antifatiga, ¿merece la pena si trabajas de pie?
 description: Para qué sirve una alfombrilla antifatiga con escritorio elevable, qué grosor y material elegir y los errores más comunes al usarla.
 category: montaje
 tipo: articulo
+image: /img/alfombrilla-antifatiga.svg
 orden: 4
 date: 2026-10-16
 ---
@@ -28,6 +29,8 @@ No hace milagros: no sustituye a cambiar de postura ni a moverte. Lo que hace es
 - **Material**: la espuma de poliuretano es la más habitual por su equilibrio entre amortiguación y durabilidad. Las de espuma muy blanda pierden forma pronto.
 - **Tamaño**: unos 50 × 75 cm o más, para poder cambiar el peso de un pie a otro y moverte un poco.
 
+<figure class="ilustracion"><a href="/img/alfombrilla-antifatiga.svg" target="_blank"><img src="/img/alfombrilla-antifatiga.svg" alt="Persona trabajando de pie en un escritorio elevable sobre una alfombrilla antifatiga de 1,5 a 2 cm de grosor con bordes en rampa" width="720" height="380" loading="lazy" decoding="async"></a><figcaption>Grosor, bordes biselados y tamaño: lo que importa en una alfombrilla antifatiga.</figcaption></figure>
+
 ### Las alfombrillas con relieve
 
 Algunos modelos tienen zonas elevadas, bultos o bordes para apoyar el pie en distintas posiciones. Animan a moverte más, pero ocupan más espacio y no son del gusto de todos. Si es tu primera alfombrilla, una lisa es la apuesta segura.
@@ -45,5 +48,7 @@ Un calzado cómodo con algo de amortiguación hace una parte del trabajo. Con bu
 ## Completa el puesto de pie
 
 La alfombrilla es el último paso. Antes, asegúrate de que tu escritorio llega a la altura correcta para trabajar de pie, que puedes consultar en la [tabla de alturas por estatura](/altura-escritorio-segun-estatura).
+
+<div class="para-quien"><div class="si"><p class="pq-t">Te compensa si…</p><ul><li>Trabajas de pie más de 20-30 minutos seguidos.</li><li>Tu suelo es duro: baldosa, parqué o hormigón.</li><li>Sueles estar en calcetines o con calzado plano.</li></ul></div><div class="no"><p class="pq-t">Probablemente no la necesitas si…</p><ul><li>Tienes moqueta gruesa bajo el escritorio.</li><li>Casi siempre trabajas sentado.</li><li>Vas a dejar la silla con ruedas encima.</li></ul></div></div>
 
 [Ver alfombrillas antifatiga para escritorio](amazon:alfombrilla antifatiga escritorio de pie "boton")

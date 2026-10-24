@@ -9,8 +9,8 @@
   --tape: #f2c230;
   --tape-soft: #fdf3cf;
 
-  --sans: 'Archivo Variable', system-ui, sans-serif;
-  --serif: 'Source Serif 4 Variable', Georgia, serif;
+  --sans: 'Archivo Variable', 'Archivo Fallback', system-ui, sans-serif;
+  --serif: 'Source Serif 4 Variable', 'Serif Fallback', Georgia, serif;
   --measure: 68ch;
   --gutter: clamp(16px, 4vw, 40px);
 }
@@ -109,7 +109,7 @@ h1, h2, h3 {
 .list .d { display: block; color: var(--ink-soft); font-size: 0.95rem; margin-top: 3px; }
 
 /* ---------- Artículo ---------- */
-.crumbs { font-size: 0.9rem; color: var(--ink-soft); padding-top: 28px; }
+.crumbs { font-size: 0.9rem; color: var(--ink-soft); padding-top: 28px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .crumbs a { color: var(--ink-soft); }
 .article-head { padding-block: 18px 30px; border-bottom: 1px solid var(--line); }
 .article-head h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); max-width: 22ch; }
@@ -191,3 +191,72 @@ h1, h2, h3 {
 .prose figure.ilustracion { margin: 1.8em 0; }
 .prose figure.ilustracion img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .prose figure.ilustracion figcaption { font-family: var(--sans); font-size: 0.9rem; color: var(--ink-soft); margin-top: 8px; }
+
+/* ---------- Temas y tarjetas ---------- */
+.topic-block { padding-top: 26px; border-top: 2px solid var(--ink); }
+.topic-block + .topic-block { margin-top: 56px; }
+.topic-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 16px; align-items: center; margin-bottom: 22px; }
+.topic-head h2 { font-size: 1.75rem; }
+.topic-head h2 a { color: inherit; text-decoration: none; }
+.topic-head h2 a:hover { text-decoration: underline; text-decoration-color: var(--tape); text-decoration-thickness: 3px; }
+.topic-head .intro { color: var(--ink-soft); margin: 4px 0 0; font-size: 0.98rem; }
+.topic-all { font-size: 0.95rem; font-weight: 600; white-space: nowrap; }
+.topic-icon { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 6px; color: var(--ink); background: var(--tape) repeating-linear-gradient(90deg, transparent 0 7px, rgba(24, 40, 58, 0.28) 7px 8px) top / 100% 7px no-repeat; }
+.topic-icon-lg { width: 60px; height: 60px; margin-bottom: 14px; }
+
+.grid { display: grid; gap: 22px; }
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.card { min-width: 0; }
+.card-link { display: flex; flex-direction: column; height: 100%; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--paper); transition: border-color 0.15s; }
+.card-link:hover { color: var(--ink); border-color: var(--ink); }
+.card-link:hover .card-title { text-decoration: underline; text-decoration-color: var(--tape); text-decoration-thickness: 3px; }
+.card-thumb { aspect-ratio: 16 / 9; background: var(--office); border-bottom: 1px solid var(--line); overflow: hidden; }
+.card-thumb img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; padding: 6px; }
+.card-body { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px; flex: 1; }
+.card-topic { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--ink-soft); }
+.card-title { font-size: 1.15rem; font-stretch: 88%; line-height: 1.22; }
+.card-desc { margin: 0; font-size: 0.93rem; color: var(--ink-soft); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card-meta { margin: auto 0 0; padding-top: 6px; font-size: 0.82rem; color: var(--ink-soft); }
+
+.topic-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 8px; border-radius: 999px; background: var(--tape-soft); color: var(--ink); text-decoration: none; font-weight: 600; }
+.topic-chip:hover { color: var(--ink); background: var(--tape); }
+
+/* ---------- Caja de autor ---------- */
+.author { display: flex; gap: 16px; align-items: flex-start; margin-top: 28px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 8px; }
+.author-photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.author-initials { display: grid; place-items: center; background: var(--ink); color: var(--tape); font-weight: 760; font-size: 1.3rem; font-stretch: 80%; }
+.author-name { margin: 0; font-weight: 700; }
+.author-bio { margin: 4px 0 0; color: var(--ink-soft); font-size: 0.95rem; }
+
+/* ---------- Para quién sí / no ---------- */
+.para-quien { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; font-family: var(--sans); font-size: 1rem; line-height: 1.5; }
+.para-quien > div { border-radius: 8px; padding: 16px 18px; }
+.para-quien .si { background: #e7f2ea; border: 1px solid #b9d8c2; }
+.para-quien .no { background: #f8ecea; border: 1px solid #e5c3bd; }
+.para-quien .pq-t { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-weight: 750; font-stretch: 88%; font-size: 1.08rem; }
+.para-quien .pq-t::before { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; color: #fff; font-size: 0.8rem; font-weight: 800; }
+.para-quien .si .pq-t::before { content: '✓'; background: #2e7d4f; }
+.para-quien .no .pq-t::before { content: '✕'; background: #b0463a; }
+.para-quien ul { margin: 0; padding-left: 1.1em; }
+.para-quien li + li { margin-top: 4px; }
+.para-quien.elige > div { background: var(--office); border: 1px solid var(--line); }
+.para-quien.elige > div:first-child { border-top: 4px solid var(--blue); }
+.para-quien.elige > div:last-child { border-top: 4px solid var(--tape); }
+.para-quien.elige .pq-t::before { content: none; }
+
+@media (max-width: 960px) {
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .topic-head { grid-template-columns: auto minmax(0, 1fr); }
+  .topic-all { grid-column: 1 / -1; }
+  .grid-2 { grid-template-columns: 1fr; gap: 14px; }
+  /* En móvil, cada tema es un carrusel horizontal que se desliza con el dedo */
+  .grid-3 { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) 10px; scrollbar-width: thin; }
+  .grid-3 > .card { flex: 0 0 82%; scroll-snap-align: start; }
+  .card-title { font-size: 1.05rem; }
+  .card-desc { -webkit-line-clamp: 2; font-size: 0.9rem; }
+  .para-quien { grid-template-columns: 1fr; }
+}

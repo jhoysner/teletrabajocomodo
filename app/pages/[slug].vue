@@ -55,7 +55,9 @@ useHead({
 <template>
   <article class="wrap">
     <nav v-if="isArticle && cat" class="crumbs" aria-label="Ruta">
-      <NuxtLink to="/">Inicio</NuxtLink> / <NuxtLink :to="`/tema/${d.category}`">{{ cat.name }}</NuxtLink>
+      <NuxtLink to="/">Inicio</NuxtLink>
+      <span aria-hidden="true">/</span>
+      <NuxtLink :to="`/tema/${d.category}`" class="topic-chip"><TopicIcon :name="d.category!" :size="16" />{{ cat.name }}</NuxtLink>
     </nav>
     <header class="article-head" :style="isArticle ? '' : 'padding-top: 36px'">
       <h1>{{ d.title }}</h1>
@@ -74,9 +76,10 @@ useHead({
           Algunos enlaces de esta página llevan a Amazon. En calidad de Afiliado de Amazon, obtengo ingresos por las
           compras adscritas que cumplen los requisitos aplicables. A ti no te cuesta nada más.
         </p>
+        <AuthorBox v-if="isArticle" />
         <section v-if="d.related?.length" class="related">
-          <h2>Sigue leyendo sobre {{ cat?.name.toLowerCase() }}</h2>
-          <ArticleList :items="d.related" />
+          <h2>Sigue leyendo</h2>
+          <GuideGrid :items="d.related" :cols="2" show-topic />
         </section>
       </div>
       <aside v-if="d.toc.length > 2" class="toc" aria-label="En esta guía">

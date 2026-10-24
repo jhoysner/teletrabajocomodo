@@ -55,4 +55,6 @@ En un escritorio en L elevable, todo el tablero sube y baja a la vez. Si quieres
 - **Carga máxima** frente a todo lo que vas a poner, tablero incluido. Te ayudamos a calcularlo en [cuánto peso aguanta un escritorio elevable](/peso-maximo-escritorio-elevable).
 - **Estabilidad:** las L suelen ser bastante estables gracias a la tercera pata, pero aplica lo mismo que explicamos en [por qué tiembla un escritorio elevable](/escritorio-elevable-tiembla).
 
+<div class="para-quien"><div class="si"><p class="pq-t">Una L te compensa si…</p><ul><li>Usas a diario las dos alas del escritorio.</li><li>Tienes mucho equipo y necesitas superficie.</li><li>Tu esquina tiene espacio de sobra en las dos paredes.</li></ul></div><div class="no"><p class="pq-t">Mejor otra opción si…</p><ul><li>Solo quieres aprovechar la esquina.</li><li>Necesitas zonas a distinta altura.</li><li>Tienes un presupuesto ajustado.</li></ul></div></div>
+
 [Ver escritorios elevables en forma de L](amazon:escritorio elevable en L esquina eléctrico "boton")

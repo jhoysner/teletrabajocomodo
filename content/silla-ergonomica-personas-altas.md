@@ -3,6 +3,7 @@ title: Sillas de oficina para personas altas: medidas que debe tener
 description: Si mides más de 1,85 m, estas son las medidas que debe tener tu silla de oficina o de trabajo: altura máxima del asiento, profundidad, respaldo y carga máxima.
 category: sillas
 tipo: articulo
+image: /img/silla-persona-alta.svg
 orden: 2
 date: 2026-10-16
 updated: 2026-10-23
@@ -23,6 +24,8 @@ Si mides más de 1,85 m y buscas una silla de oficina o de trabajo alta, probabl
 ## Altura del asiento: el primer filtro
 
 Según nuestra [tabla de alturas por estatura](/altura-escritorio-segun-estatura), una persona de 1,90 m necesita un asiento a unos 48-49 cm del suelo, y una de 2 m, a unos 51 cm. Muchas sillas estándar se quedan en 50-52 cm de altura máxima, lo que deja muy poco margen o ninguno.
+
+<figure class="ilustracion"><a href="/img/silla-persona-alta.svg" target="_blank"><img src="/img/silla-persona-alta.svg" alt="Persona alta sentada en una silla con respaldo alto, reposacabezas, asiento de al menos 50 cm de profundidad a 48-51 cm del suelo y pistón de gas más largo" width="720" height="400" loading="lazy" decoding="async"></a><figcaption>Las medidas que debe tener una silla para personas de más de 1,85 m.</figcaption></figure>
 
 Algunas marcas ofrecen **pistones de gas más largos** como accesorio o en versiones "XL". Si la silla que te gusta tiene esa opción, es la forma más sencilla de ganar unos centímetros.
 

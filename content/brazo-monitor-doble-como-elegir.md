@@ -61,4 +61,6 @@ En la parte trasera del monitor hay cuatro agujeros roscados. Su separación (75
 
 El borde superior de cada pantalla debe quedar a la altura de los ojos o un poco por debajo, a unos 50-70 cm de distancia. Si usas una pantalla principal y otra secundaria, pon la principal justo enfrente y la secundaria ligeramente girada hacia ti. Más sobre postura en la [guía de postura frente al ordenador](/postura-correcta-ordenador).
 
+<div class="para-quien"><div class="si"><p class="pq-t">Un brazo te conviene si…</p><ul><li>Con su peana, la pantalla queda baja.</li><li>Usas dos monitores y quieres alinearlos.</li><li>Tu escritorio tiene poco fondo.</li></ul></div><div class="no"><p class="pq-t">Piénsalo dos veces si…</p><ul><li>Tu monitor no tiene VESA ni adaptador.</li><li>El tablero es de cristal o muy fino y no tienes refuerzo.</li><li>El peso del monitor queda fuera del rango del brazo.</li></ul></div></div>
+
 [Ver brazos para monitor doble con muelle de gas](amazon:brazo monitor doble muelle de gas "boton")

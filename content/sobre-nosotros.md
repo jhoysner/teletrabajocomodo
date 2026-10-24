@@ -4,7 +4,7 @@ description: Quién está detrás de estas guías, cómo las preparamos y cómo 
 tipo: pagina
 ---
 
-Me llamo **Jhoysner Corona**. Soy ingeniero en informática y llevo más de nueve años trabajando como programador, la mayor parte de ese tiempo en remoto, desde casa. Es decir: muchas horas delante de una pantalla, y bastantes de ellas con el puesto mal montado.
+Me llamo **Jhoysner Corona**. Soy ingeniero en informática y llevo más de diez años trabajando como programador. Es decir: muchas horas delante de una pantalla, y bastantes de ellas con el puesto mal montado.
 
 Este sitio nace de esa experiencia. Cuando empecé a buscar cómo colocar bien la mesa, la silla o el monitor, encontré mucha publicidad disfrazada de consejo y pocas medidas concretas. Aquí intento hacer lo contrario: explicar **qué medir, qué comprobar y por qué**, para que cada persona pueda decidir qué necesita según su cuerpo y su espacio.
 

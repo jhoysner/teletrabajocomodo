@@ -2,7 +2,7 @@
 import { site, categories } from '../../site.config'
 
 const { data: articles } = await useFetch('/api/articulos')
-const byCat = (c: string) => (articles.value || []).filter((a) => a.category === c)
+const byCat = (c: string) => (articles.value || []).filter((a) => a.category === c).slice(0, 6)
 
 useSeoMeta({
   title: 'Guías para montar tu puesto de teletrabajo en casa',
@@ -67,12 +67,16 @@ useHead({
 
     <section class="section">
       <div class="wrap">
-        <div v-for="(c, key) in categories" :key="key" class="topic">
-          <div>
-            <h2><NuxtLink :to="`/tema/${key}`">{{ c.name }}</NuxtLink></h2>
-            <p class="intro">{{ c.intro }}</p>
-          </div>
-          <ArticleList :items="byCat(String(key))" />
+        <div v-for="(c, key) in categories" :key="key" class="topic-block">
+          <header class="topic-head">
+            <span class="topic-icon"><TopicIcon :name="String(key)" :size="26" /></span>
+            <div>
+              <h2><NuxtLink :to="`/tema/${key}`">{{ c.name }}</NuxtLink></h2>
+              <p class="intro">{{ c.intro }}</p>
+            </div>
+            <NuxtLink :to="`/tema/${key}`" class="topic-all">Todas las guías de {{ c.name.toLowerCase() }}</NuxtLink>
+          </header>
+          <GuideGrid :items="byCat(String(key))" />
         </div>
       </div>
     </section>

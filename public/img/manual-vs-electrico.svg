@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="360" fill="#EEF2F4"/>
+  <g font-size="17" font-weight="700" fill="#18283A">
+    <text x="40" y="42">Manivela</text>
+    <text x="390" y="42">Eléctrico</text>
+  </g>
+  <line x1="360" y1="56" x2="360" y2="340" stroke="#C9D3DC" stroke-width="2"/>
+  <!-- manivela -->
+  <rect x="60" y="110" width="250" height="12" rx="2" fill="#C9D3DC" stroke="#18283A" stroke-width="2"/>
+  <rect x="90" y="122" width="22" height="150" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <rect x="258" y="122" width="22" height="150" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <line x1="74" y1="274" x2="128" y2="274" stroke="#18283A" stroke-width="7" stroke-linecap="round"/>
+  <line x1="242" y1="274" x2="296" y2="274" stroke="#18283A" stroke-width="7" stroke-linecap="round"/>
+  <!-- manivela -->
+  <line x1="280" y1="140" x2="318" y2="140" stroke="#18283A" stroke-width="5" stroke-linecap="round"/>
+  <line x1="318" y1="140" x2="318" y2="170" stroke="#18283A" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="318" cy="174" r="7" fill="#2B5C9E"/>
+  <path d="M300 186 A26 26 0 1 0 336 160" fill="none" stroke="#B88A00" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <rect x="100" y="64" width="170" height="28" rx="4" fill="#F2C230"/>
+  <text x="185" y="83" text-anchor="middle" font-size="13" font-weight="700" fill="#18283A">decenas de vueltas</text>
+  <!-- eléctrico -->
+  <rect x="410" y="110" width="250" height="12" rx="2" fill="#C9D3DC" stroke="#18283A" stroke-width="2"/>
+  <rect x="440" y="122" width="22" height="150" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <rect x="608" y="122" width="22" height="150" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <line x1="424" y1="274" x2="478" y2="274" stroke="#18283A" stroke-width="7" stroke-linecap="round"/>
+  <line x1="592" y1="274" x2="646" y2="274" stroke="#18283A" stroke-width="7" stroke-linecap="round"/>
+  <rect x="440" y="128" width="22" height="26" rx="3" fill="#2B5C9E"/>
+  <rect x="608" y="128" width="22" height="26" rx="3" fill="#2B5C9E"/>
+  <!-- botonera con memorias -->
+  <rect x="500" y="124" width="70" height="20" rx="4" fill="#18283A"/>
+  <g fill="#F2C230"><circle cx="512" cy="134" r="4"/><circle cx="526" cy="134" r="4"/><circle cx="540" cy="134" r="4"/><circle cx="554" cy="134" r="4"/></g>
+  <rect x="446" y="64" width="180" height="28" rx="4" fill="#F2C230"/>
+  <text x="536" y="83" text-anchor="middle" font-size="13" font-weight="700" fill="#18283A">un botón, 10–20 s</text>
+  <text x="535" y="168" text-anchor="middle" font-size="12" fill="#18283A">botones de memoria</text>
+  <g font-size="13" fill="#18283A" text-anchor="middle">
+    <text x="185" y="306">Para ajustar una vez</text>
+    <text x="185" y="324">y dejarlo fijo</text>
+    <text x="535" y="306">Para alternar sentado</text>
+    <text x="535" y="324">y de pie cada día</text>
+  </g>
+</svg>

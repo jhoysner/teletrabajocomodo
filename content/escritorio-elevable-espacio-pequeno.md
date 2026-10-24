@@ -3,6 +3,7 @@ title: Escritorio elevable para espacios pequeños, medidas que funcionan
 description: Qué ancho y fondo mínimos necesitas en un escritorio elevable para un piso pequeño, y cómo ganar espacio sin renunciar a una postura correcta.
 category: escritorios
 tipo: articulo
+image: /img/espacio-pequeno-medidas.svg
 orden: 4
 date: 2026-10-16
 ---
@@ -21,6 +22,8 @@ En muchos pisos el puesto de teletrabajo acaba en una esquina del salón o del d
 ## El fondo es la medida que más importa
 
 La pantalla debe quedar más o menos a la distancia de un brazo extendido, entre 50 y 70 cm de los ojos. Si el escritorio tiene solo 50 cm de fondo, el monitor acaba casi encima del teclado. Hay dos formas de ganar distancia sin un tablero más profundo:
+
+<figure class="ilustracion"><a href="/img/espacio-pequeno-medidas.svg" target="_blank"><img src="/img/espacio-pequeno-medidas.svg" alt="Vista superior de un escritorio de 100 a 120 cm de ancho y 60 cm de fondo con un monitor de 24 pulgadas, un portátil y un teclado, y sus anchos aproximados" width="720" height="400" loading="lazy" decoding="async"></a><figcaption>Lo que ocupa cada cosa sobre un escritorio pequeño.</figcaption></figure>
 
 - **Un brazo para monitor**, que libera la base de la pantalla y permite colocarla al fondo del todo, incluso ligeramente por detrás del borde. Mira cómo elegirlo en la guía de [brazos para monitor](/brazo-monitor-doble-como-elegir).
 - **Un monitor más pequeño o un portátil con soporte**, si de verdad no hay sitio.

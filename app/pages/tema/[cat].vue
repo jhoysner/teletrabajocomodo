@@ -15,11 +15,12 @@ useHead({ link: [{ rel: 'canonical', href: `${site.url}/tema/${key}` }] })
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta"><NuxtLink to="/">Inicio</NuxtLink></nav>
     <header class="article-head">
+      <span class="topic-icon topic-icon-lg"><TopicIcon :name="key" :size="32" /></span>
       <h1>{{ cat.name }}</h1>
       <p class="lead">{{ cat.intro }}</p>
     </header>
-    <div class="section" style="max-width: 760px; padding-top: 24px">
-      <ArticleList :items="items" />
+    <div class="section" style="padding-top: 32px">
+      <GuideGrid :items="items" />
     </div>
   </div>
 </template>

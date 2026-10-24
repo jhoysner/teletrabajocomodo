@@ -62,6 +62,8 @@ Deja siempre un margen de al menos un 30% sobre la carga máxima. Los motores qu
 - **Sistema anticolisión**: detiene el escritorio si choca con algo al bajar (una silla, un cajón).
 - **Garantía de los motores**: muchas marcas dan más años al motor que al resto de la estructura.
 
+<div class="para-quien elige"><div class="opcion"><p class="pq-t">Elige un motor si…</p><ul><li>Pones un portátil o un solo monitor.</li><li>Tu tablero mide hasta 120-140 cm.</li><li>Buscas el precio más ajustado.</li></ul></div><div class="opcion"><p class="pq-t">Elige dos motores si…</p><ul><li>Vas a poner dos o más monitores o el PC encima.</li><li>Usas un tablero grande o de madera maciza.</li><li>Quieres que suba más rápido y con más margen de carga.</li></ul></div></div>
+
 [Ver escritorios elevables de doble motor](amazon:escritorio elevable eléctrico doble motor "boton")
 
 ## ¿Y si solo quiero el marco?

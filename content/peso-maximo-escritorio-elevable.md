@@ -3,6 +3,7 @@ title: ¿Cuánto peso aguanta un escritorio elevable? Cómo calcular el tuyo
 description: Cuánto pesan monitores, ordenadores y tableros, cómo sumar la carga real de tu puesto y qué margen dejar sobre la carga máxima del escritorio.
 category: escritorios
 tipo: articulo
+image: /img/peso-escritorio.svg
 orden: 5
 date: 2026-10-16
 ---
@@ -35,6 +36,8 @@ Si aún no has elegido tablero, en [qué tablero elegir para un escritorio eleva
 ## Un ejemplo de cálculo
 
 Puesto con dos monitores de 27" en brazo, portátil y accesorios, sobre un tablero de aglomerado de 140 × 70 cm:
+
+<figure class="ilustracion"><a href="/img/peso-escritorio.svg" target="_blank"><img src="/img/peso-escritorio.svg" alt="Escritorio con dos monitores, brazo, portátil y tablero, y la suma de sus pesos: 40 kg en total, por lo que conviene un escritorio de al menos 52 kg de carga" width="720" height="380" loading="lazy" decoding="async"></a><figcaption>Ejemplo de cálculo: 40 kg sobre la mesa, busca al menos 52 kg de carga.</figcaption></figure>
 
 - Dos monitores: 10 kg
 - Brazo doble: 5 kg

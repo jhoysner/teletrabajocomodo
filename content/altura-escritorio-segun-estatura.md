@@ -3,6 +3,7 @@ title: Altura correcta del escritorio según tu estatura (tabla de 150 a 200 cm)
 description: La altura del escritorio, de la silla y de la pantalla para tu estatura, sentado y de pie, y cómo afinarla en dos minutos con la regla de los codos.
 category: escritorios
 tipo: articulo
+image: /img/alturas-escritorio-inversa.svg
 orden: 1
 date: 2026-10-16
 updated: 2026-10-23
@@ -40,6 +41,8 @@ Si prefieres no buscar tu fila, la [calculadora de la portada](/) te da las tres
 ## Mi escritorio mide 72, 75, 78 u 81 cm: ¿para qué estatura es?
 
 Si ya tienes el escritorio (o estás mirando uno fijo) y quieres saber si te encaja, busca su altura en esta tabla. Indica la estatura para la que esa mesa queda a la altura correcta **trabajando sentado**, con los codos a 90°.
+
+<figure class="ilustracion"><a href="/img/alturas-escritorio-inversa.svg" target="_blank"><img src="/img/alturas-escritorio-inversa.svg" alt="Cuatro escritorios de 72, 75, 78 y 81 cm de altura con la estatura que corresponde a cada uno trabajando sentado: 1,73, 1,81, 1,88 y 1,95 m" width="720" height="380" loading="lazy" decoding="async"></a><figcaption>Estatura aproximada para cada altura de escritorio, trabajando sentado.</figcaption></figure>
 
 | Altura del escritorio | Estatura ideal (sentado) |
 |---|---|

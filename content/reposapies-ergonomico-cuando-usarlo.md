@@ -51,4 +51,6 @@ Si tu escritorio es regulable en altura, lo correcto es ajustar primero el escri
 
 Y si trabajas de pie, el accesorio equivalente no es el reposapiés sino la [alfombrilla antifatiga](/alfombrilla-antifatiga-merece-la-pena).
 
+<div class="para-quien"><div class="si"><p class="pq-t">Lo necesitas si…</p><ul><li>Tu escritorio es fijo y alto para tu estatura.</li><li>Al subir la silla, los pies ya no apoyan planos.</li><li>Notas presión detrás de los muslos.</li></ul></div><div class="no"><p class="pq-t">No es la solución si…</p><ul><li>Tu escritorio es regulable: ajústalo primero.</li><li>Te faltan más de 10-12 cm: mejor otra mesa.</li><li>Trabajas de pie: ahí ayuda una alfombrilla.</li></ul></div></div>
+
 [Ver reposapiés ergonómicos regulables](amazon:reposapiés ergonómico regulable altura "boton")

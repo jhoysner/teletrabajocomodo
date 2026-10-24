@@ -14,9 +14,7 @@ export default defineNuxtConfig({
   // Estilos incrustados en el HTML: la página se pinta sin esperar a descargar el CSS.
   features: { inlineStyles: true },
   css: [
-    '@fontsource-variable/archivo/wdth.css',
-    '@fontsource-variable/source-serif-4/wght.css',
-    '@fontsource-variable/source-serif-4/wght-italic.css',
+    '~/assets/fonts.css',
     '~/assets/main.css',
   ],
 
@@ -27,6 +25,8 @@ export default defineNuxtConfig({
       viewport: 'width=device-width, initial-scale=1',
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'preload', href: '/fonts/archivo.woff2', as: 'font', type: 'font/woff2', crossorigin: '' },
+        { rel: 'preload', href: '/fonts/source-serif-4.woff2', as: 'font', type: 'font/woff2', crossorigin: '' },
       ],
       meta: [
         { name: 'theme-color', content: '#18283A' },
