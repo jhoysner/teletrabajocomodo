@@ -1,13 +1,14 @@
 ---
-title: Sillas ergonómicas para personas altas (más de 1,85 m)
-description: Qué medidas comprobar en una silla si mides más de 1,85 m: altura máxima del asiento, profundidad, altura del respaldo y carga máxima.
+title: Sillas de oficina para personas altas: medidas que debe tener
+description: Si mides más de 1,85 m, estas son las medidas que debe tener tu silla de oficina o de trabajo: altura máxima del asiento, profundidad, respaldo y carga máxima.
 category: sillas
 tipo: articulo
 orden: 2
 date: 2026-10-16
+updated: 2026-10-23
 ---
 
-Si mides más de 1,85 m, probablemente ya conoces la sensación: rodillas por encima de las caderas, respaldo que termina a mitad de la espalda y un asiento que se queda corto para tus muslos. La mayoría de las sillas de oficina se diseñan para estaturas medias, y por encima de cierta altura dejan de ajustarse.
+Si mides más de 1,85 m y buscas una silla de oficina o de trabajo alta, probablemente ya conoces la sensación: rodillas por encima de las caderas, respaldo que termina a mitad de la espalda y un asiento que se queda corto para tus muslos. La mayoría de las sillas de oficina se diseñan para estaturas medias, y por encima de cierta altura dejan de ajustarse.
 
 <aside class="ficha">
 <p class="ficha-t">Qué comprobar en la ficha</p>

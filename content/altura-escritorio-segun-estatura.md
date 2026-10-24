@@ -5,6 +5,7 @@ category: escritorios
 tipo: articulo
 orden: 1
 date: 2026-10-16
+updated: 2026-10-23
 ---
 
 La mayoría de los escritorios de casa miden entre 72 y 76 cm de alto. Es una altura pensada para una persona de unos 1,75 m. Si mides 1,60 m o 1,90 m, ese escritorio "estándar" te obliga a subir los hombros o a encorvarte durante ocho horas, y ahí empiezan los dolores de cuello y de muñecas.
@@ -35,6 +36,32 @@ Estos valores salen de proporciones corporales medias. Úsalos como punto de par
 | 200 cm | 51 cm | 83 cm | 126 cm |
 
 Si prefieres no buscar tu fila, la [calculadora de la portada](/) te da las tres alturas moviendo un control.
+
+## Mi escritorio mide 72, 75, 78 u 81 cm: ¿para qué estatura es?
+
+Si ya tienes el escritorio (o estás mirando uno fijo) y quieres saber si te encaja, busca su altura en esta tabla. Indica la estatura para la que esa mesa queda a la altura correcta **trabajando sentado**, con los codos a 90°.
+
+| Altura del escritorio | Estatura ideal (sentado) |
+|---|---|
+| 66 cm | unos 157-161 cm |
+| 68 cm | unos 162-166 cm |
+| 70 cm | unos 167-171 cm |
+| 72 cm | unos 171-175 cm |
+| 74 cm | unos 176-180 cm |
+| 75 cm | unos 179-183 cm |
+| 76 cm | unos 181-185 cm |
+| 78 cm | unos 186-190 cm |
+| 80 cm | unos 191-195 cm |
+| 81 cm | unos 193-197 cm |
+| 83 cm | unos 198-202 cm |
+| 85 cm | unos 203-207 cm |
+
+<aside class="ficha">
+<p class="ficha-t">¿Para quién es un escritorio de 81 cm?</p>
+<p>Para trabajar sentado, un escritorio de 81 cm encaja con personas de <strong>unos 1,93 a 1,97 m</strong>. Si mides menos, tendrás que subir la silla para que los codos queden a la altura de la mesa y, probablemente, usar un reposapiés. Si es un escritorio elevable a 81 cm, sin problema: bájalo a tu altura.</p>
+</aside>
+
+**Si la mesa es más alta de lo que te corresponde**, no hace falta cambiarla: sube la silla hasta que los codos queden a la altura del tablero y apoya los pies en un [reposapiés](/reposapies-ergonomico-cuando-usarlo). **Si es más baja**, es más difícil de corregir: unos elevadores para las patas o un [escritorio regulable](/escritorio-elevable-manual-o-electrico) son las opciones habituales.
 
 ## Cómo comprobar la altura con tu cuerpo
 
@@ -78,7 +105,7 @@ Con la tabla de arriba puedes saber qué recorrido necesitas antes de comprar:
 
 ### ¿Qué altura tiene un escritorio estándar?
 
-Entre 72 y 76 cm. Es adecuado para estaturas de entre 1,72 y 1,82 m, aproximadamente.
+Entre 72 y 76 cm. Es adecuado para estaturas de entre 1,72 y 1,85 m, aproximadamente.
 
 ### ¿La altura cambia si trabajo con portátil?
 
