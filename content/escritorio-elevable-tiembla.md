@@ -50,6 +50,7 @@ Si el tablero sobresale mucho por los lados de las patas, los extremos vibran m�
 
 - **Pegar el escritorio a la pared.** Apoyado contra la pared, el balanceo hacia delante y atrás desaparece casi por completo. Deja un par de centímetros para que no roce al subir.
 - **Barras o kits estabilizadores.** Algunas marcas venden travesaños adicionales o soportes en diagonal que refuerzan la estructura.
+- **Revisar el montaje.** Si lo montaste deprisa, repasa los pasos de [cómo montar un escritorio elevable](/montar-escritorio-elevable).
 - **Repartir el peso.** Un PC pesado colgado en un extremo desequilibra el conjunto; mejor en el centro. Lo explicamos en [cuánto peso aguanta un escritorio elevable](/peso-maximo-escritorio-elevable).
 
 ## Qué mirar al comprar para evitarlo

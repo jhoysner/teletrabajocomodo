@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="360" fill="#EEF2F4"/>
+  <text x="40" y="42" font-size="17" font-weight="700" fill="#18283A">Consumo en un año (estimación, escritorio de dos motores)</text>
+  <!-- escala: 1 kWh = 13 px -->
+  <g font-size="14" fill="#18283A">
+    <text x="40" y="96">Motores en marcha</text>
+    <rect x="200" y="80" width="44" height="24" fill="#2B5C9E"/>
+    <text x="254" y="97" font-weight="700">~3,4 kWh</text>
+    <text x="40" y="140">En reposo (0,5 W)</text>
+    <rect x="200" y="124" width="57" height="24" fill="#F2C230"/>
+    <text x="267" y="141" font-weight="700">~4,4 kWh</text>
+    <text x="40" y="184" font-weight="700">Total escritorio</text>
+    <rect x="200" y="168" width="44" height="24" fill="#2B5C9E"/><rect x="244" y="168" width="57" height="24" fill="#F2C230"/>
+    <text x="311" y="185" font-weight="700">~8 kWh ≈ 2 € al año</text>
+    <text x="40" y="244">Un monitor de 24"</text>
+    <text x="40" y="262" font-size="12" fill="#4A5A6B">(~20 W, 8 h, 250 días)</text>
+    <rect x="200" y="232" width="468" height="24" fill="#C9D3DC" stroke="#18283A" stroke-width="1"/>
+    <text x="210" y="249" font-weight="700">~40 kWh</text>
+  </g>
+  <line x1="200" y1="66" x2="200" y2="276" stroke="#18283A" stroke-width="1.5"/>
+  <g font-size="13" fill="#18283A">
+    <text x="40" y="312">Supuestos: 10 cambios de altura al día de unos 20 s, motores de ~250 W en marcha,</text>
+    <text x="40" y="330">0,5 W en reposo todo el año y luz a unos 0,20-0,25 €/kWh con impuestos.</text>
+  </g>
+</svg>

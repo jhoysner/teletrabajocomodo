@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="300" fill="#EEF2F4"/>
+  <g font-size="13" fill="#18283A">
+    <!-- paso 1 -->
+    <circle cx="70" cy="44" r="16" fill="#F2C230" stroke="#18283A" stroke-width="1.5"/><text x="70" y="49" text-anchor="middle" font-weight="700">1</text>
+    <rect x="40" y="150" width="130" height="12" fill="#E9D8BC" stroke="#18283A" stroke-width="2"/>
+    <path d="M58 150 V112 M152 150 V112 M58 140 H152" stroke="#18283A" stroke-width="5" fill="none"/>
+    <text x="40" y="196" font-weight="700">Tablero boca abajo</text>
+    <text x="40" y="214">sobre una manta,</text>
+    <text x="40" y="232">marco encima</text>
+    <!-- paso 2 -->
+    <circle cx="240" cy="44" r="16" fill="#F2C230" stroke="#18283A" stroke-width="1.5"/><text x="240" y="49" text-anchor="middle" font-weight="700">2</text>
+    <rect x="210" y="150" width="130" height="12" fill="#E9D8BC" stroke="#18283A" stroke-width="2"/>
+    <path d="M228 150 V112 M322 150 V112 M228 140 H322" stroke="#18283A" stroke-width="5" fill="none"/>
+    <g fill="#2B5C9E"><circle cx="242" cy="145" r="5"/><circle cx="275" cy="145" r="5"/><circle cx="308" cy="145" r="5"/></g>
+    <path d="M276 96 l0 30" stroke="#2B5C9E" stroke-width="4"/><path d="M268 96 h16" stroke="#2B5C9E" stroke-width="4"/>
+    <text x="210" y="196" font-weight="700">Atornillar sin forzar</text>
+    <text x="210" y="214">agujero guía en</text>
+    <text x="210" y="232">aglomerado</text>
+    <!-- paso 3 -->
+    <circle cx="410" cy="44" r="16" fill="#F2C230" stroke="#18283A" stroke-width="1.5"/><text x="410" y="49" text-anchor="middle" font-weight="700">3</text>
+    <rect x="380" y="90" width="130" height="12" fill="#E9D8BC" stroke="#18283A" stroke-width="2"/>
+    <path d="M398 102 V160 M492 102 V160" stroke="#18283A" stroke-width="5"/>
+    <rect x="430" y="104" width="32" height="12" rx="2" fill="#18283A"/>
+    <path d="M446 116 C446 140 470 150 500 162" stroke="#2B5C9E" stroke-width="2.5" fill="none"/>
+    <text x="380" y="196" font-weight="700">Darle la vuelta</text>
+    <text x="380" y="214">entre dos personas</text>
+    <text x="380" y="232">y conectar cables</text>
+    <!-- paso 4 -->
+    <circle cx="580" cy="44" r="16" fill="#F2C230" stroke="#18283A" stroke-width="1.5"/><text x="580" y="49" text-anchor="middle" font-weight="700">4</text>
+    <rect x="555" y="128" width="130" height="12" fill="#E9D8BC" stroke="#18283A" stroke-width="2"/>
+    <path d="M573 140 V160 M667 140 V160" stroke="#18283A" stroke-width="5"/>
+    <path d="M620 118 V84 M612 92 l8 -8 8 8 M612 110 l8 8 8 -8" stroke="#2B5C9E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="555" y="196" font-weight="700">Calibrar (reset)</text>
+    <text x="555" y="214">y guardar tus</text>
+    <text x="555" y="232">alturas en memoria</text>
+  </g>
+  <text x="40" y="278" font-size="13" fill="#18283A">Cuenta con una hora y media o dos horas, y con dos personas para girar el escritorio.</text>
+</svg>

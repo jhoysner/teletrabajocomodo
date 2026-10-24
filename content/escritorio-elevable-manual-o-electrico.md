@@ -52,6 +52,8 @@ Si en cambio tu problema es que las mesas normales no se ajustan a ti (mides 1,5
 
 ## Si eliges eléctrico
 
+¿Te preocupa el gasto o el ruido? Un escritorio eléctrico gasta [unos 2 € de luz al año](/consumo-escritorio-elevable) y en marcha suena [menos que una conversación](/ruido-escritorio-elevable).
+
 Tendrás que decidir entre uno o dos motores. Lo explicamos en [escritorio elevable de un motor o de dos motores](/escritorio-elevable-un-motor-o-dos-motores). Y si tu espacio es reducido, mira también [escritorios elevables para espacios pequeños](/escritorio-elevable-espacio-pequeno).
 
 <div class="para-quien elige"><div class="opcion"><p class="pq-t">Elige manivela si…</p><ul><li>Lo vas a ajustar una vez y dejarlo así.</li><li>Tu estatura no encaja con las mesas estándar.</li><li>No tienes un enchufe cerca.</li></ul></div><div class="opcion"><p class="pq-t">Elige eléctrico si…</p><ul><li>Quieres alternar sentado y de pie varias veces al día.</li><li>Te interesan las memorias de altura.</li><li>Lo compartes con alguien de otra estatura y lo cambiáis a diario.</li></ul></div></div>

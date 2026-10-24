@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="340" fill="#EEF2F4"/>
+  <text x="40" y="42" font-size="17" font-weight="700" fill="#18283A">¿Cuánto suena? Referencias en decibelios (dB)</text>
+  <!-- escala 20..80 dB -> x 60..680 (10.33 px/dB) -->
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#cfe3d5"/><stop offset="0.5" stop-color="#F2C230"/><stop offset="1" stop-color="#e2a196"/></linearGradient></defs>
+  <rect x="60" y="150" width="620" height="22" rx="4" fill="url(#g)" stroke="#18283A" stroke-width="1"/>
+  <g stroke="#18283A" stroke-width="1.5">
+    <line x1="60" y1="172" x2="60" y2="182"/><line x1="163" y1="172" x2="163" y2="182"/><line x1="267" y1="172" x2="267" y2="182"/>
+    <line x1="370" y1="172" x2="370" y2="182"/><line x1="473" y1="172" x2="473" y2="182"/><line x1="577" y1="172" x2="577" y2="182"/><line x1="680" y1="172" x2="680" y2="182"/>
+  </g>
+  <g font-size="13" fill="#18283A" text-anchor="middle">
+    <text x="60" y="198">20</text><text x="163" y="198">30</text><text x="267" y="198">40</text><text x="370" y="198">50</text><text x="473" y="198">60</text><text x="577" y="198">70</text><text x="680" y="198">80 dB</text>
+  </g>
+  <!-- marcadores -->
+  <g font-size="13" fill="#18283A" text-anchor="middle">
+    <line x1="163" y1="150" x2="163" y2="128" stroke="#18283A"/><text x="163" y="120">susurro</text>
+    <line x1="267" y1="150" x2="267" y2="128" stroke="#18283A"/><text x="267" y="120">biblioteca</text>
+    <line x1="473" y1="150" x2="473" y2="128" stroke="#18283A"/><text x="473" y="120">conversación</text>
+    <line x1="603" y1="150" x2="603" y2="128" stroke="#18283A"/><text x="603" y="120">aspiradora</text>
+  </g>
+  <!-- rango escritorio -->
+  <rect x="318" y="220" width="104" height="30" rx="4" fill="#2B5C9E"/>
+  <text x="370" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">45–55 dB</text>
+  <line x1="318" y1="210" x2="422" y2="210" stroke="#2B5C9E" stroke-width="4"/>
+  <text x="370" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#18283A">escritorio elevable en marcha</text>
+  <text x="40" y="306" font-size="13" fill="#18283A">Cada 10 dB más se perciben aproximadamente como el doble de ruido.</text><text x="40" y="324" font-size="13" fill="#18283A">Y el escritorio solo suena los segundos que tarda en subir o bajar.</text>
+</svg>

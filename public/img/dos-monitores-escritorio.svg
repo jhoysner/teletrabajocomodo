@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Archivo Variable, Arial, Helvetica, sans-serif">
+  <rect width="720" height="380" fill="#EEF2F4"/>
+  <text x="40" y="42" font-size="17" font-weight="700" fill="#18283A">Vista desde arriba: ancho que ocupan dos monitores</text>
+  <!-- escala 3.6 px/cm. Tablero 160 x 80 -> 576 x 288? demasiado alto: usar 2.9 px/cm -> 464 x 232 -->
+  <rect x="40" y="70" width="464" height="232" rx="4" fill="#FFFFFF" stroke="#18283A" stroke-width="2"/>
+  <!-- dos 27" ~ 62 cm cada uno -> 180 px -->
+  <path d="M92 104 L272 92" stroke="#18283A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M276 92 L456 104" stroke="#18283A" stroke-width="12" stroke-linecap="round"/>
+  <!-- brazo doble -->
+  <circle cx="274" cy="78" r="8" fill="#2B5C9E"/>
+  <path d="M274 78 L182 96 M274 78 L366 96" stroke="#2B5C9E" stroke-width="4"/>
+  <!-- teclado -->
+  <rect x="214" y="226" width="120" height="30" rx="4" fill="#C9D3DC" stroke="#18283A" stroke-width="1.5"/>
+  <!-- cotas -->
+  <line x1="92" y1="128" x2="456" y2="128" stroke="#B88A00" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="192" y="138" width="164" height="26" rx="4" fill="#F2C230"/>
+  <text x="274" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#18283A">2 × 27": unos 124 cm</text>
+  <line x1="40" y1="322" x2="504" y2="322" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="40" y1="314" x2="40" y2="330" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="504" y1="314" x2="504" y2="330" stroke="#18283A" stroke-width="1.5"/>
+  <rect x="222" y="310" width="100" height="25" rx="4" fill="#F2C230"/>
+  <text x="272" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#18283A">160 cm</text>
+  <line x1="524" y1="70" x2="524" y2="302" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="516" y1="70" x2="532" y2="70" stroke="#18283A" stroke-width="1.5"/>
+  <line x1="516" y1="302" x2="532" y2="302" stroke="#18283A" stroke-width="1.5"/>
+  <text x="536" y="190" font-size="13" font-weight="700" fill="#18283A">80 cm</text>
+  <g font-size="13" fill="#18283A">
+    <text x="536" y="96" font-weight="700">Mínimos orientativos</text>
+    <text x="536" y="118">2 × 24": 140 × 70 cm</text>
+    <text x="536" y="138">2 × 27": 160 × 80 cm</text>
+    <text x="536" y="236">Monitores en ligero</text>
+    <text x="536" y="254">ángulo hacia ti, con</text>
+    <text x="536" y="272">un brazo doble</text>
+  </g>
+</svg>

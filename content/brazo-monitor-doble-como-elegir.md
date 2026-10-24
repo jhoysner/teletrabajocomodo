@@ -57,6 +57,8 @@ Los **monitores ultrapanorámicos y curvos** suelen pesar más (7-9 kg en 34") y
 
 En la parte trasera del monitor hay cuatro agujeros roscados. Su separación (75 × 75 mm, 100 × 100 mm…) es el patrón VESA, y tiene que coincidir con el del brazo. Lo explicamos paso a paso en [cómo saber si tu monitor es compatible con un brazo](/vesa-monitor-compatible-brazo).
 
+Si todavía no tienes escritorio, mira también qué medidas necesita un [escritorio elevable para dos monitores](/escritorio-elevable-dos-monitores).
+
 ## Altura correcta una vez montado
 
 El borde superior de cada pantalla debe quedar a la altura de los ojos o un poco por debajo, a unos 50-70 cm de distancia. Si usas una pantalla principal y otra secundaria, pon la principal justo enfrente y la secundaria ligeramente girada hacia ti. Más sobre postura en la [guía de postura frente al ordenador](/postura-correcta-ordenador).
