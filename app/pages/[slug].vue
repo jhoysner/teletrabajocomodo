@@ -32,7 +32,7 @@ if (isArticle) {
     inLanguage: 'es-ES',
     datePublished: d.date,
     dateModified: d.updated || d.date,
-    author: { '@type': 'Person', name: site.author, url: `${site.url}/sobre-nosotros` },
+    author: { '@type': 'Person', name: site.author, url: `${site.url}/sobre-nosotros`, image: `${site.url}/img/autor-400.webp` },
     publisher: { '@type': 'Organization', name: site.name, url: site.url },
     mainEntityOfPage: url,
   })

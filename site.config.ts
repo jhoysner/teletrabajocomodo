@@ -8,7 +8,7 @@ export const site = {
   authorBio:
     'Ingeniero en informática y programador con más de diez años de experiencia, muchas horas al día frente a una pantalla. Escribe estas guías con las medidas y comprobaciones que le habría gustado tener al montar su propio puesto.',
   // Pon aquí la ruta de tu foto (por ejemplo /img/autor.webp) y se mostrará en la caja de autor.
-  authorPhoto: '',
+  authorPhoto: '/img/autor.webp',
   email: 'contacto@teletrabajocomodo.com',
 
   // Tu ID de Afiliados de Amazon.es (por ejemplo "teletrabajoc-21").
