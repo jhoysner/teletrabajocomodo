@@ -30,6 +30,8 @@ export default defineNuxtConfig({
       ],
       meta: [
         { name: 'theme-color', content: '#18283A' },
+        // Verificación del sitio en Pinterest
+        { name: 'p:domain_verify', content: 'af709e8a0d65407a8ab538b92cb23a50' },
         { property: 'og:site_name', content: site.name },
         { property: 'og:locale', content: 'es_ES' },
         { property: 'og:image', content: `${site.url}/og.png` },
