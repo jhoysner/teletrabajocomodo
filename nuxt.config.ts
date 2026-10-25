@@ -25,6 +25,7 @@ export default defineNuxtConfig({
       viewport: 'width=device-width, initial-scale=1',
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'alternate', type: 'application/rss+xml', title: 'Teletrabajo Cómodo', href: '/rss.xml' },
         { rel: 'preload', href: '/fonts/archivo.woff2', as: 'font', type: 'font/woff2', crossorigin: '' },
         { rel: 'preload', href: '/fonts/source-serif-4.woff2', as: 'font', type: 'font/woff2', crossorigin: '' },
       ],
@@ -48,7 +49,7 @@ export default defineNuxtConfig({
     serverAssets: [{ baseName: 'content', dir: './content' }],
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/sitemap.xml', '/temas', ...slugs],
+      routes: ['/', '/sitemap.xml', '/rss.xml', '/temas', ...slugs],
       failOnError: true,
     },
   },
