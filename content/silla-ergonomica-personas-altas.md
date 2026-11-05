@@ -43,7 +43,7 @@ Para personas altas, el **reposacabezas regulable en altura** sí tiene más sen
 
 ## Reposabrazos y escritorio
 
-Los reposabrazos tienen que quedar a la altura de tu escritorio. Si mides 1,90 m, tu escritorio debería estar a unos 78-79 cm para trabajar sentado, por encima de los 72-75 cm habituales. Si tu mesa es fija y baja, ni la mejor silla lo compensa: considera un [escritorio regulable](/escritorio-elevable-manual-o-electrico).
+Los reposabrazos tienen que quedar a la altura de tu escritorio. Si mides 1,90 m, tu escritorio debería estar a unos 78-79 cm para trabajar sentado, por encima de los 72-75 cm habituales. Si tu mesa es fija y baja, ni la mejor silla lo compensa: considera un [escritorio regulable](/como-elegir-escritorio-elevable).
 
 ## Carga máxima
 

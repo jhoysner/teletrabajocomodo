@@ -72,7 +72,7 @@ Es útil si te reclinas a menudo, por ejemplo en llamadas largas. Si trabajas si
 4. Pon los reposabrazos a la altura del escritorio, con los hombros relajados.
 5. Ajusta la tensión del respaldo para que te sostenga sin empujarte.
 
-Si al hacer esto los pies ya no llegan al suelo porque tu escritorio es alto, necesitas un [reposapiés](/reposapies-ergonomico-cuando-usarlo).
+Si al hacer esto los pies ya no llegan al suelo porque tu escritorio es alto, necesitas un [reposapiés](/reposapies-y-alfombrilla-antifatiga).
 
 ## La norma que puedes buscar en la ficha
 

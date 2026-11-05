@@ -1,10 +1,12 @@
 ---
-title: Brazo para monitor doble, cómo elegirlo según peso y pulgadas
-description: Qué mirar en un brazo para dos monitores: peso por brazo, tamaño de pantalla, tipo de sujeción, grosor del escritorio y compatibilidad VESA.
+title: Dos monitores: cómo elegir el brazo doble y el escritorio
+description: Qué mirar en un brazo para dos monitores (peso, pulgadas, sujeción, VESA) y qué ancho, fondo y carga necesita el escritorio para dos pantallas de 24 o 27 pulgadas.
 category: monitores
 tipo: articulo
+image: /img/dos-monitores-escritorio.svg
 orden: 1
 date: 2026-10-16
+updated: 2026-11-05
 ---
 
 Un brazo para monitor libera espacio en el escritorio y, sobre todo, permite poner la pantalla a la altura y distancia correctas, algo que las peanas originales casi nunca consiguen. Con dos monitores, además, te deja alinearlos perfectamente. Pero elegir mal el brazo es fácil: si el peso no encaja, la pantalla se cae o se sube sola.
@@ -57,11 +59,32 @@ Los **monitores ultrapanorámicos y curvos** suelen pesar más (7-9 kg en 34") y
 
 En la parte trasera del monitor hay cuatro agujeros roscados. Su separación (75 × 75 mm, 100 × 100 mm…) es el patrón VESA, y tiene que coincidir con el del brazo. Lo explicamos paso a paso en [cómo saber si tu monitor es compatible con un brazo](/vesa-monitor-compatible-brazo).
 
-Si todavía no tienes escritorio, mira también qué medidas necesita un [escritorio elevable para dos monitores](/escritorio-elevable-dos-monitores).
 
-## Altura correcta una vez montado
+## El escritorio para dos monitores
 
-El borde superior de cada pantalla debe quedar a la altura de los ojos o un poco por debajo, a unos 50-70 cm de distancia. Si usas una pantalla principal y otra secundaria, pon la principal justo enfrente y la secundaria ligeramente girada hacia ti. Más sobre postura en la [guía de postura frente al ordenador](/postura-correcta-ordenador).
+Dos pantallas cambian las cuentas del escritorio: más ancho, algo más de fondo y más carga.
+
+<figure class="ilustracion"><a href="/img/dos-monitores-escritorio.svg" target="_blank"><img src="/img/dos-monitores-escritorio.svg" alt="Vista superior de un escritorio de 160 por 80 cm con dos monitores de 27 pulgadas en un brazo doble, que ocupan unos 124 cm de ancho" width="720" height="380" loading="lazy" decoding="async"></a><figcaption>Dos monitores de 27" ocupan unos 124 cm: con un tablero de 160 cm queda margen a los lados.</figcaption></figure>
+
+| Monitores | Ancho juntos | Tablero recomendado | Carga aproximada (con tablero) |
+|---|---|---|---|
+| 24" + portátil | unos 90 cm | 120-140 × 60-70 cm | 25-30 kg |
+| 2 × 24" | unos 110 cm | 140 × 70 cm | 30-40 kg |
+| 2 × 27" | unos 124 cm | 160 × 80 cm | 40-50 kg |
+
+Deja 15-20 cm libres a cada lado para el ratón, una lámpara o el portátil. Y con pantallas grandes, más fondo: para dos de 27", 80 cm te deja sentarte a buena distancia; con 70 cm también funciona si el brazo lleva las pantallas hacia el fondo.
+
+**Carga:** con dos monitores de 27", brazo, accesorios y un tablero de 160 × 80 cm, el total ronda los 40-50 kg. Con el 30 % de margen, busca al menos 55-65 kg. En la práctica, para dos pantallas grandes lo sensato es **un escritorio de dos motores**, que suele traer más capacidad y una estructura más estable. El calculador de [cómo elegir un escritorio elevable](/como-elegir-escritorio-elevable) te da la cifra exacta para tu equipo.
+
+<div class="para-quien elige"><div class="opcion"><p class="pq-t">Con dos de 24" te basta…</p><ul><li>Un tablero de 140 × 70 cm.</li><li>Un motor si el tablero es ligero.</li><li>Un brazo doble de gama media.</li></ul></div><div class="opcion"><p class="pq-t">Con dos de 27" busca…</p><ul><li>Un tablero de 160 × 80 cm.</li><li>Dos motores y 80 kg o más de carga.</li><li>Un brazo doble con rango de peso amplio.</li></ul></div></div>
+
+[Ver escritorios elevables de 160 cm con doble motor](amazon:escritorio elevable eléctrico 160x80 doble motor "boton")
+
+## Cómo colocar las dos pantallas
+
+- **Si usas las dos por igual:** la unión entre ambas, justo delante de ti, con las dos ligeramente giradas hacia ti.
+- **Si una es la principal:** esa enfrente, y la secundaria a un lado, girada hacia ti.
+- **Altura:** el borde superior de cada pantalla a la altura de los ojos o un poco por debajo, a unos 50-70 cm. Más sobre postura en la [guía de postura frente al ordenador](/postura-correcta-ordenador).
 
 <div class="para-quien"><div class="si"><p class="pq-t">Un brazo te conviene si…</p><ul><li>Con su peana, la pantalla queda baja.</li><li>Usas dos monitores y quieres alinearlos.</li><li>Tu escritorio tiene poco fondo.</li></ul></div><div class="no"><p class="pq-t">Piénsalo dos veces si…</p><ul><li>Tu monitor no tiene VESA ni adaptador.</li><li>El tablero es de cristal o muy fino y no tienes refuerzo.</li><li>El peso del monitor queda fuera del rango del brazo.</li></ul></div></div>
 

@@ -11,6 +11,7 @@ export interface Doc {
   updated?: string
   orden?: number
   image?: string
+  tool?: string
   readingMinutes: number
   toc: { id: string; text: string }[]
   html: string
@@ -105,6 +106,7 @@ function parseDoc(slug: string, raw: string): Doc {
     orden: fm.orden,
     // Miniatura para tarjetas: la indicada en el encabezado o la primera ilustración del texto.
     image: fm.image || body.match(/\/img\/[a-z0-9-]+\.svg/)?.[0],
+    tool: fm.tool || undefined,
     readingMinutes: Math.max(1, Math.round(words / 220)),
     toc,
     html,

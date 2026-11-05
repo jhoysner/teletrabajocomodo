@@ -4,14 +4,15 @@ description: La altura del escritorio, de la silla y de la pantalla para tu esta
 category: escritorios
 tipo: articulo
 image: /img/alturas-escritorio-inversa.svg
+tool: calculadora
 orden: 1
 date: 2026-10-16
-updated: 2026-10-23
+updated: 2026-11-05
 ---
 
 La mayoría de los escritorios de casa miden entre 72 y 76 cm de alto. Es una altura pensada para una persona de unos 1,75 m. Si mides 1,60 m o 1,90 m, ese escritorio "estándar" te obliga a subir los hombros o a encorvarte durante ocho horas, y ahí empiezan los dolores de cuello y de muñecas.
 
-La buena noticia es que la altura correcta no se adivina: se mide. Aquí tienes una tabla por estatura y un método para comprobarla con tu propio cuerpo.
+La buena noticia es que la altura correcta no se adivina: se mide. Arriba tienes una calculadora que te da la altura de la silla, del escritorio y de la pantalla para tu estatura; debajo, la tabla completa y un método para comprobarla con tu propio cuerpo.
 
 <aside class="ficha">
 <p class="ficha-t">La regla que manda sobre cualquier tabla</p>
@@ -36,7 +37,7 @@ Estos valores salen de proporciones corporales medias. Úsalos como punto de par
 | 195 cm | 50 cm | 81 cm | 123 cm |
 | 200 cm | 51 cm | 83 cm | 126 cm |
 
-Si prefieres no buscar tu fila, la [calculadora de la portada](/) te da las tres alturas moviendo un control.
+Si prefieres no buscar tu fila, la calculadora del principio de la página te da las tres alturas, la de la pantalla y el rango de escritorio elevable que necesitas.
 
 ## Mi escritorio mide 72, 75, 78 u 81 cm: ¿para qué estatura es?
 
@@ -64,7 +65,7 @@ Si ya tienes el escritorio (o estás mirando uno fijo) y quieres saber si te enc
 <p>Para trabajar sentado, un escritorio de 81 cm encaja con personas de <strong>unos 1,93 a 1,97 m</strong>. Si mides menos, tendrás que subir la silla para que los codos queden a la altura de la mesa y, probablemente, usar un reposapiés. Si es un escritorio elevable a 81 cm, sin problema: bájalo a tu altura.</p>
 </aside>
 
-**Si la mesa es más alta de lo que te corresponde**, no hace falta cambiarla: sube la silla hasta que los codos queden a la altura del tablero y apoya los pies en un [reposapiés](/reposapies-ergonomico-cuando-usarlo). **Si es más baja**, es más difícil de corregir: unos elevadores para las patas o un [escritorio regulable](/escritorio-elevable-manual-o-electrico) son las opciones habituales.
+**Si la mesa es más alta de lo que te corresponde**, no hace falta cambiarla: sube la silla hasta que los codos queden a la altura del tablero y apoya los pies en un [reposapiés](/reposapies-y-alfombrilla-antifatiga). **Si es más baja**, es más difícil de corregir: unos elevadores para las patas o un [escritorio regulable](/como-elegir-escritorio-elevable) son las opciones habituales.
 
 ## Cómo comprobar la altura con tu cuerpo
 
@@ -81,9 +82,9 @@ Necesitas una cinta métrica y dos minutos.
 
 Es el caso más común en casa: una mesa de 75 cm para alguien que necesitaría 68 cm. Tienes tres salidas, de más barata a más cara:
 
-- **Subir la silla y añadir reposapiés.** Recuperas la postura de los brazos sin cambiar el escritorio. Te lo explicamos en la guía de [reposapiés ergonómicos](/reposapies-ergonomico-cuando-usarlo).
+- **Subir la silla y añadir reposapiés.** Recuperas la postura de los brazos sin cambiar el escritorio. Te lo explicamos en la guía de [reposapiés ergonómicos](/reposapies-y-alfombrilla-antifatiga).
 - **Bandeja para teclado bajo la mesa.** Baja el teclado y el ratón unos 6-10 cm. Funciona si el canto de tu mesa permite atornillarla.
-- **Cambiar a un escritorio regulable.** Si compartes el puesto con otra persona o quieres alternar sentado y de pie, es la solución definitiva. Mira las diferencias entre [escritorios de uno y dos motores](/escritorio-elevable-un-motor-o-dos-motores).
+- **Cambiar a un escritorio regulable.** Si compartes el puesto con otra persona o quieres alternar sentado y de pie, es la solución definitiva. En la guía de [cómo elegir un escritorio elevable](/como-elegir-escritorio-elevable) tienes un calculador que te dice qué rango, carga y número de motores necesitas.
 
 ## Y la pantalla, ¿a qué altura?
 
@@ -100,9 +101,24 @@ Para levantar el monitor sin libros debajo, un brazo articulado da más margen q
 Con la tabla de arriba puedes saber qué recorrido necesitas antes de comprar:
 
 - **Mira tu altura "de pie"** en la tabla y comprueba que el escritorio llegue a ella con 2-3 cm de margen. Las personas de más de 1,85 m deben fijarse especialmente en la altura máxima, porque muchos modelos económicos se quedan en 118-120 cm.
-- **Mira tu altura "sentado"** y comprueba que el escritorio baje hasta ella. Si mides menos de 1,60 m, busca modelos que bajen hasta 60-62 cm.
+- **Mira tu altura "sentado"** y comprueba que el escritorio baje hasta ella. Si mides menos de 1,71 m, ya necesitas que baje de 71 cm, y eso suele significar patas de tres tramos.
+
+En la práctica, los escritorios con patas de dos tramos van de unos 71 a 121 cm y sirven para estaturas de entre 1,71 y 1,88 m. Fuera de ese margen, busca patas de tres tramos. Lo explicamos con modelos concretos en [cómo elegir un escritorio elevable](/como-elegir-escritorio-elevable).
 
 [Ver escritorios elevables en Amazon](amazon:escritorio elevable eléctrico "boton")
+
+## ¿Cuánto tiempo estar de pie?
+
+Tener un escritorio elevable no significa pasar el día de pie: muchas horas seguidas de pie también cansan piernas, pies y zona lumbar. Lo que buscan las recomendaciones de ergonomía es **alternar**. La mejor postura es la siguiente.
+
+<figure class="ilustracion"><a href="/img/pauta-20-8-2.svg" target="_blank"><img src="/img/pauta-20-8-2.svg" alt="Barra de 30 minutos dividida en 20 minutos sentado, 8 minutos de pie y 2 minutos de movimiento" width="720" height="300" loading="lazy" decoding="async"></a><figcaption>La pauta 20-8-2: una referencia sencilla para alternar posturas.</figcaption></figure>
+
+- **Pauta 20-8-2:** en cada media hora, unos 20 minutos sentado, 8 de pie y 2 moviéndote. No es una norma oficial, pero es fácil de seguir.
+- **Empieza poco a poco:** la primera semana, 15-20 minutos de pie dos o tres veces al día; la segunda, bloques de 30 minutos. Si notas dolor (no cansancio), vuelve a sentarte y reduce.
+- **Asocia la postura a tareas:** "llamadas de pie" se mantiene mejor que "30 minutos cada hora". Las memorias de altura ayudan: si cambiar cuesta un botón, lo harás más.
+- **De pie, las mismas reglas:** codos a 90° (tu altura "de pie" de la tabla), pantalla a la altura de los ojos, peso en los dos pies y, sobre suelo duro, una [alfombrilla antifatiga](/reposapies-y-alfombrilla-antifatiga).
+
+Si tienes una lesión o dolor persistente de espalda, piernas o pies, consulta con un profesional sanitario antes de cambiar tus hábitos.
 
 ## Preguntas rápidas
 

@@ -71,6 +71,8 @@ useHead({
 
     <div class="article-grid">
       <div>
+        <EscritorioSelector v-if="d.tool === 'selector'" class="tool" />
+        <AlturaCalculadora v-if="d.tool === 'calculadora'" class="tool" />
         <div class="prose" v-html="d.html" />
         <p v-if="isArticle" class="disclosure">
           Algunos enlaces de esta página llevan a Amazon. En calidad de Afiliado de Amazon, obtengo ingresos por las

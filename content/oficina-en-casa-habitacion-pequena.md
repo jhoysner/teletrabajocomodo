@@ -1,10 +1,12 @@
 ---
-title: Cómo montar una oficina en casa en una habitación pequeña
-description: Dónde colocar el escritorio, qué medidas reservar y cómo ganar espacio en una habitación pequeña sin sacrificar la postura ni la luz.
+title: Oficina en casa en una habitación pequeña: medidas y distribución
+description: Dónde colocar el escritorio, qué ancho y fondo mínimos necesitas (también si es elevable) y cómo ganar espacio en una habitación pequeña sin sacrificar la postura ni la luz.
 category: montaje
 tipo: articulo
+image: /img/espacio-pequeno-medidas.svg
 orden: 2
 date: 2026-10-16
+updated: 2026-11-05
 ---
 
 No hace falta una habitación entera para teletrabajar bien. Hace falta un rincón bien pensado: un escritorio con las medidas justas, buena luz y espacio para moverte. Estas son las decisiones que más pesan cuando el espacio es poco.
@@ -28,9 +30,45 @@ Evita, si puedes, trabajar de cara a una pared pegada a la cara: al cabo de las 
 
 ## 2. El escritorio: medidas antes que estética
 
-Un escritorio de 60 cm de fondo es el mínimo para que la pantalla quede a buena distancia. Si solo te cabe uno de 50 cm, compensa con un brazo para monitor que lleve la pantalla al fondo. Tienes más detalles en [escritorios elevables para espacios pequeños](/escritorio-elevable-espacio-pequeno).
+Hay dos medidas que no conviene recortar: el **fondo**, que decide a qué distancia queda la pantalla, y el **ancho**, que depende de lo que pongas encima.
 
-Si la habitación también es dormitorio o salón, un escritorio regulable tiene una ventaja extra: al bajarlo a la altura de una mesa normal, se integra mejor con el resto de muebles.
+### El fondo: 60 cm como mínimo
+
+La pantalla debe quedar a la distancia de un brazo extendido, entre 50 y 70 cm de los ojos. Con un escritorio de 50 cm de fondo, el monitor acaba casi encima del teclado. Si no te cabe uno más profundo, hay dos salidas:
+
+<figure class="ilustracion"><a href="/img/espacio-pequeno-medidas.svg" target="_blank"><img src="/img/espacio-pequeno-medidas.svg" alt="Vista superior de un escritorio de 100 a 120 cm de ancho y 60 cm de fondo con un monitor de 24 pulgadas, un portátil y un teclado, y sus anchos aproximados" width="720" height="400" loading="lazy" decoding="async"></a><figcaption>Lo que ocupa cada cosa sobre un escritorio pequeño.</figcaption></figure>
+
+- **Un brazo para monitor**, que libera la peana y permite llevar la pantalla al fondo del todo, incluso un poco por detrás del borde. Mira cómo elegirlo en la guía de [brazos para monitor](/brazo-monitor-doble-como-elegir).
+- **Un monitor más pequeño o un portátil con soporte**, si de verdad no hay sitio.
+
+### El ancho: mide lo que vas a poner
+
+| Lo que usas | Ancho aproximado que ocupa |
+|---|---|
+| Portátil de 14-15" abierto | 32-36 cm |
+| Monitor de 24" | 54-55 cm |
+| Monitor de 27" | 61-62 cm |
+| Teclado completo | 44-46 cm |
+| Teclado compacto + ratón | 35-45 cm |
+
+Con un portátil y un monitor, 100-120 cm es suficiente. Dos monitores de 24" juntos ya ocupan unos 110 cm, así que un tablero de 100 cm se queda corto.
+
+### Si el escritorio es elevable
+
+Un escritorio elevable cabe en casi cualquier sitio y, en un dormitorio o un salón, tiene una ventaja extra: bajado a altura de mesa se integra mejor con el resto de muebles. Pero en espacios justos hay que revisar cuatro cosas:
+
+- **Rodapiés y enchufes.** El rodapié puede impedir pegarlo del todo a la pared: calcula 1-2 cm extra.
+- **Cables con holgura** desde el enchufe hasta la altura máxima. Una bandeja bajo el tablero evita tirones.
+- **Ventanas y estanterías.** Que el tablero no choque con el alféizar o una balda al subir a la altura de pie.
+- **Patas en C** (abiertas por un lado): dejan meter un cajón con ruedas o acercar más la silla.
+
+Los modelos de 100-120 cm suelen ser de un motor y patas de dos tramos, que van bien para estaturas de 1,71 a 1,88 m. Fuera de ese margen, o si vas a poner mucho peso, revisa la guía de [cómo elegir un escritorio elevable](/como-elegir-escritorio-elevable).
+
+[Ver escritorios elevables de 100 a 120 cm](amazon:escritorio elevable eléctrico 120x60 "boton")
+
+### ¿Y un escritorio de esquina?
+
+Los escritorios en L aprovechan muy bien las esquinas, pero en versión elevable necesitan tres patas y tres motores, y son bastante más caros. Si tu esquina permite un escritorio recto de 120 cm, suele ser mejor inversión. Lo comparamos en [escritorio elevable en L](/escritorio-elevable-esquina-l).
 
 ## 3. Gana espacio en vertical
 
@@ -56,7 +94,7 @@ En una habitación compartida, cerrar la jornada es más fácil si el puesto "de
 - [ ] Pantalla perpendicular a la ventana.
 - [ ] Escritorio de al menos 60 cm de fondo.
 - [ ] Altura del escritorio según tu estatura ([tabla](/altura-escritorio-segun-estatura)).
-- [ ] Pies apoyados, con reposapiés si hace falta.
+- [ ] Pies apoyados, con [reposapiés](/reposapies-y-alfombrilla-antifatiga) si hace falta.
 - [ ] Cables recogidos.
 - [ ] Una luz de escritorio para la tarde.
 

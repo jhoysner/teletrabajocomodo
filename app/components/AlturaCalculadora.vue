@@ -3,10 +3,7 @@ const altura = ref(172)
 const min = 150
 const max = 205
 
-// Estimaciones antropométricas habituales (±2 cm). Se ajustan comprobando codos a 90°.
-const asiento = computed(() => Math.round(altura.value * 0.25 + 1))
-const sentado = computed(() => Math.round(altura.value * 0.415))
-const dePie = computed(() => Math.round(altura.value * 0.63))
+const m = computed(() => medidas(altura.value))
 
 const ticks = Array.from({ length: max - min + 1 }, (_, i) => min + i)
 const pos = computed(() => ((altura.value - min) / (max - min)) * 100)
@@ -44,13 +41,21 @@ const pos = computed(() => ((altura.value - min) / (max - min)) * 100)
     </div>
     <div class="calc-out">
     <div class="results" aria-live="polite">
-      <div><strong>{{ asiento }} cm</strong><span>altura del asiento de la silla</span></div>
-      <div><strong>{{ sentado }} cm</strong><span>escritorio trabajando sentado</span></div>
-      <div><strong>{{ dePie }} cm</strong><span>escritorio trabajando de pie</span></div>
+      <div><strong>{{ m.asiento }} cm</strong><span>altura del asiento de la silla</span></div>
+      <div><strong>{{ m.sentado }} cm</strong><span>escritorio trabajando sentado</span></div>
+      <div><strong>{{ m.dePie }} cm</strong><span>escritorio trabajando de pie</span></div>
     </div>
+    <dl class="calc-extra" aria-live="polite">
+      <div><dt>Borde superior de la pantalla, sentado</dt><dd>{{ m.pantallaSentado }} cm del suelo</dd></div>
+      <div>
+        <dt>Si compras un escritorio elevable, que vaya de</dt>
+        <dd>{{ m.rangoMin }} a {{ m.rangoMax }} cm <span class="tramos">{{ m.tresTramos ? 'patas de 3 tramos' : 'basta con 2 tramos' }}</span></dd>
+      </div>
+    </dl>
     <p class="note">
-      Son valores orientativos (±2 cm). Afínalos con la regla de los codos a 90°:
-      <NuxtLink to="/altura-escritorio-segun-estatura">tabla completa por estatura</NuxtLink>.
+      Valores orientativos (±2 cm). Afínalos con la regla de los codos a 90°:
+      <NuxtLink to="/altura-escritorio-segun-estatura">tabla completa por estatura</NuxtLink> ·
+      <NuxtLink to="/como-elegir-escritorio-elevable">qué escritorio elevable necesitas</NuxtLink>.
     </p>
     </div>
   </section>

@@ -1,86 +1,156 @@
 [
- {"slug":"altura-escritorio-segun-estatura","board":"Ergonomía y postura","img":"/img/alturas-escritorio-inversa.svg",
-  "a":{"kicker":"Tabla por estatura","title":"Altura correcta del escritorio según tu estatura"},
-  "b":{"kicker":"¿Mides 1,90 m?","title":"Tu escritorio, a unos 79 cm para trabajar sentado"},
-  "desc":"Tabla de alturas de escritorio y silla según tu estatura, de 150 a 200 cm, para trabajar sentado y de pie. Ideas para tu oficina en casa y teletrabajo sin dolor de espalda."},
- {"slug":"escritorio-elevable-un-motor-o-dos-motores","board":"Escritorios elevables","img":"/img/un-motor-dos-motores.svg",
-  "a":{"kicker":"Escritorio elevable","title":"Un motor o dos motores: ¿cuál necesitas?"},
-  "b":{"kicker":"Antes de comprar","title":"Con dos monitores, mejor dos motores"},
-  "desc":"Diferencias reales entre un escritorio elevable de un motor y uno de dos motores: carga, velocidad, estabilidad y precio. Guía para elegir escritorio de pie para tu oficina en casa."},
- {"slug":"escritorio-elevable-manual-o-electrico","board":"Escritorios elevables","img":"/img/manual-vs-electrico.svg",
-  "a":{"kicker":"Escritorio regulable","title":"Manual o eléctrico: diferencias reales"},
-  "b":{"kicker":"La pregunta clave","title":"¿Cuántas veces al día vas a cambiar de altura?"},
-  "desc":"Escritorio regulable de manivela o eléctrico: cuál conviene según cuántas veces cambias de postura. Ideas para montar tu escritorio de pie en casa."},
- {"slug":"escritorio-elevable-espacio-pequeno","board":"Oficina en casa","img":"/img/espacio-pequeno-medidas.svg",
-  "a":{"kicker":"Pisos pequeños","title":"Escritorio elevable para espacios pequeños"},
-  "b":{"kicker":"Medida mínima","title":"60 cm de fondo para que la pantalla no quede encima"},
-  "desc":"Medidas mínimas de un escritorio elevable para un piso o habitación pequeña: ancho, fondo y espacio libre. Ideas de oficina en casa en poco espacio."},
- {"slug":"peso-maximo-escritorio-elevable","board":"Escritorios elevables","img":"/img/peso-escritorio.svg",
-  "a":{"kicker":"Carga máxima","title":"¿Cuánto peso aguanta un escritorio elevable?"},
-  "b":{"kicker":"Haz la cuenta","title":"Suma todo, tablero incluido, y deja un 30\u00a0% de margen"},
-  "desc":"Cómo calcular el peso que va a soportar tu escritorio elevable: monitores, ordenador, brazo y tablero. Evita forzar los motores de tu escritorio de pie."},
- {"slug":"escritorio-elevable-tiembla","board":"Escritorios elevables","img":"/img/escritorio-tiembla.svg",
-  "a":{"kicker":"Problemas comunes","title":"¿Por qué tiembla mi escritorio elevable?"},
-  "b":{"kicker":"Revisa esto primero","title":"Tornillos, tacos de los pies y el brazo del monitor"},
-  "desc":"Causas y soluciones cuando un escritorio elevable se mueve o tiembla al trabajar de pie. Trucos para un escritorio de pie estable en casa."},
- {"slug":"cuanto-tiempo-de-pie-escritorio-elevable","board":"Ergonomía y postura","img":"/img/pauta-20-8-2.svg",
-  "a":{"kicker":"Trabajar de pie","title":"¿Cuánto tiempo estar de pie con un escritorio elevable?"},
-  "b":{"kicker":"La pauta 20-8-2","title":"20 min sentado, 8 de pie y 2 moviéndote"},
-  "desc":"Cuánto tiempo trabajar de pie, cada cuánto alternar postura y cómo empezar con un escritorio elevable sin dolor de pies ni espalda."},
- {"slug":"tablero-escritorio-elevable","board":"Escritorios elevables","img":"/img/tablero-medidas.svg",
-  "a":{"kicker":"Hazlo a medida","title":"Qué tablero elegir para un escritorio elevable"},
-  "b":{"kicker":"Medidas que funcionan","title":"120-160 cm de ancho y 18-30 mm de grosor"},
-  "desc":"Medidas, grosor y materiales del tablero para un escritorio elevable si compras solo la estructura. Ideas DIY para tu escritorio de pie."},
- {"slug":"escritorio-elevable-esquina-l","board":"Oficina en casa","img":"/img/escritorio-l-plano.svg",
-  "a":{"kicker":"Aprovecha la esquina","title":"Escritorio elevable en L: medidas y qué mirar"},
-  "b":{"kicker":"Antes de comprar","title":"Tres patas, tres motores y todo sube a la vez"},
-  "desc":"Escritorio elevable en forma de L o de esquina: cuánto espacio ocupa, cuándo merece la pena y alternativas. Ideas para oficina en casa en una esquina."},
- {"slug":"consumo-escritorio-elevable","board":"Escritorios elevables","img":"/img/consumo-escritorio.svg",
-  "a":{"kicker":"Factura de la luz","title":"¿Cuánto consume un escritorio elevable?"},
-  "b":{"kicker":"La respuesta corta","title":"Unos 2 € de luz al año"},
-  "desc":"Cuánta electricidad gasta un escritorio elevable eléctrico en marcha y en reposo, y cuánto supone en la factura. Datos para tu oficina en casa."},
- {"slug":"ruido-escritorio-elevable","board":"Escritorios elevables","img":"/img/ruido-decibelios.svg",
-  "a":{"kicker":"Decibelios","title":"¿Hace ruido un escritorio elevable?"},
-  "b":{"kicker":"Menos que una conversación","title":"45-55 dB y solo unos segundos"},
-  "desc":"Cuánto ruido hace un escritorio elevable al subir y bajar, qué significan los decibelios y cómo elegir uno silencioso para tu piso."},
- {"slug":"montar-escritorio-elevable","board":"Escritorios elevables","img":"/img/montaje-pasos.svg",
-  "a":{"kicker":"Paso a paso","title":"Cómo montar un escritorio elevable"},
-  "b":{"kicker":"Error número uno","title":"Apretar al máximo los tornillos en aglomerado"},
-  "desc":"Guía paso a paso para montar un escritorio elevable en casa: herramientas, tiempo, calibrado y errores comunes que conviene evitar."},
- {"slug":"escritorio-elevable-dos-monitores","board":"Oficina en casa","img":"/img/dos-monitores-escritorio.svg",
-  "a":{"kicker":"Setup con dos pantallas","title":"Escritorio elevable para dos monitores"},
-  "b":{"kicker":"Dos de 27 pulgadas","title":"Necesitas un tablero de 160 × 80 cm"},
-  "desc":"Medidas, carga y brazo doble para montar dos monitores en un escritorio elevable. Ideas de setup de oficina en casa con doble pantalla."},
- {"slug":"silla-ergonomica-ajustes-importantes","board":"Sillas ergonómicas","img":"/img/profundidad-asiento.svg",
-  "a":{"kicker":"Silla ergonómica","title":"Los 5 ajustes que de verdad importan"},
-  "b":{"kicker":"Comprueba tu silla","title":"3-4 dedos entre el asiento y la rodilla"},
-  "desc":"Qué ajustes debe tener una silla ergonómica para teletrabajo y cómo configurarla en cinco minutos: altura, profundidad, lumbar, reposabrazos y respaldo."},
- {"slug":"silla-ergonomica-personas-altas","board":"Sillas ergonómicas","img":"/img/silla-persona-alta.svg",
-  "a":{"kicker":"Más de 1,85 m","title":"Sillas de oficina para personas altas"},
-  "b":{"kicker":"Lo que debe tener","title":"Asiento profundo, respaldo alto y pistón largo"},
-  "desc":"Medidas que debe tener una silla de oficina para personas altas: altura del asiento, profundidad, respaldo y carga. Silla ergonómica para teletrabajo."},
- {"slug":"brazo-monitor-doble-como-elegir","board":"Oficina en casa","img":"/img/pinza-brazo-monitor.svg",
-  "a":{"kicker":"Gana espacio","title":"Brazo para monitor doble: cómo elegirlo"},
-  "b":{"kicker":"El dato más importante","title":"El peso de cada monitor, sin la peana"},
-  "desc":"Cómo elegir un brazo para dos monitores según peso, pulgadas, sujeción y compatibilidad VESA. Ideas para ordenar tu escritorio en casa."},
- {"slug":"vesa-monitor-compatible-brazo","board":"Oficina en casa","img":"/img/patrones-vesa.svg",
-  "a":{"kicker":"¿Qué es VESA?","title":"Cómo saber si tu monitor admite un brazo"},
-  "b":{"kicker":"Mídelo en un minuto","title":"75 × 75 o 100 × 100 mm, de centro a centro"},
-  "desc":"Qué es el estándar VESA y cómo medir el patrón de tu monitor para saber si es compatible con un brazo o soporte de pared."},
- {"slug":"postura-correcta-ordenador","board":"Ergonomía y postura","img":"/img/postura-correcta.svg",
-  "a":{"kicker":"Teletrabajo sin dolor","title":"Postura correcta frente al ordenador"},
-  "b":{"kicker":"Las medidas clave","title":"Codos a 90° y pantalla a 50-70 cm"},
-  "desc":"Cómo colocar silla, escritorio, pantalla, teclado y ratón para trabajar sin dolor de espalda ni cuello. Guía de postura con medidas para teletrabajo."},
- {"slug":"oficina-en-casa-habitacion-pequena","board":"Oficina en casa","img":"/img/plano-oficina-luz.svg",
-  "a":{"kicker":"Ideas de home office","title":"Oficina en casa en una habitación pequeña"},
-  "b":{"kicker":"El truco de la luz","title":"La pantalla, perpendicular a la ventana"},
-  "desc":"Ideas para montar una oficina en casa en una habitación pequeña: dónde poner el escritorio, luz natural, medidas y cómo ganar espacio."},
- {"slug":"reposapies-ergonomico-cuando-usarlo","board":"Ergonomía y postura","img":"/img/reposapies.svg",
-  "a":{"kicker":"Accesorio infravalorado","title":"Reposapiés ergonómico: ¿lo necesitas?"},
-  "b":{"kicker":"La señal","title":"Si al subir la silla tus pies no llegan al suelo"},
-  "desc":"Cuándo necesitas un reposapiés en tu puesto de teletrabajo, qué altura e inclinación buscar y cómo elegirlo."},
- {"slug":"alfombrilla-antifatiga-merece-la-pena","board":"Ergonomía y postura","img":"/img/alfombrilla-antifatiga.svg",
-  "a":{"kicker":"Trabajar de pie","title":"Alfombrilla antifatiga: ¿merece la pena?"},
-  "b":{"kicker":"Sobre suelo duro","title":"Sí, si pasas más de 20-30 min de pie"},
-  "desc":"Para qué sirve una alfombrilla antifatiga con escritorio elevable, qué grosor y material elegir y errores comunes al usarla."}
+  {
+    "slug": "altura-escritorio-segun-estatura",
+    "board": "Ergonomía y postura",
+    "img": "/img/alturas-escritorio-inversa.svg",
+    "a": {
+      "kicker": "Tabla por estatura",
+      "title": "Altura correcta del escritorio según tu estatura"
+    },
+    "b": {
+      "kicker": "¿Mides 1,90 m?",
+      "title": "Tu escritorio, a unos 79 cm para trabajar sentado"
+    },
+    "desc": "Tabla de alturas de escritorio y silla según tu estatura, de 150 a 200 cm, para trabajar sentado y de pie. Ideas para tu oficina en casa y teletrabajo sin dolor de espalda."
+  },
+  {
+    "slug": "escritorio-elevable-esquina-l",
+    "board": "Oficina en casa",
+    "img": "/img/escritorio-l-plano.svg",
+    "a": {
+      "kicker": "Aprovecha la esquina",
+      "title": "Escritorio elevable en L: medidas y qué mirar"
+    },
+    "b": {
+      "kicker": "Antes de comprar",
+      "title": "Tres patas, tres motores y todo sube a la vez"
+    },
+    "desc": "Escritorio elevable en forma de L o de esquina: cuánto espacio ocupa, cuándo merece la pena y alternativas. Ideas para oficina en casa en una esquina."
+  },
+  {
+    "slug": "montar-escritorio-elevable",
+    "board": "Escritorios elevables",
+    "img": "/img/montaje-pasos.svg",
+    "a": {
+      "kicker": "Paso a paso",
+      "title": "Cómo montar un escritorio elevable"
+    },
+    "b": {
+      "kicker": "Error número uno",
+      "title": "Apretar al máximo los tornillos en aglomerado"
+    },
+    "desc": "Guía paso a paso para montar un escritorio elevable en casa: herramientas, tiempo, calibrado y errores comunes que conviene evitar."
+  },
+  {
+    "slug": "silla-ergonomica-ajustes-importantes",
+    "board": "Sillas ergonómicas",
+    "img": "/img/profundidad-asiento.svg",
+    "a": {
+      "kicker": "Silla ergonómica",
+      "title": "Los 5 ajustes que de verdad importan"
+    },
+    "b": {
+      "kicker": "Comprueba tu silla",
+      "title": "3-4 dedos entre el asiento y la rodilla"
+    },
+    "desc": "Qué ajustes debe tener una silla ergonómica para teletrabajo y cómo configurarla en cinco minutos: altura, profundidad, lumbar, reposabrazos y respaldo."
+  },
+  {
+    "slug": "silla-ergonomica-personas-altas",
+    "board": "Sillas ergonómicas",
+    "img": "/img/silla-persona-alta.svg",
+    "a": {
+      "kicker": "Más de 1,85 m",
+      "title": "Sillas de oficina para personas altas"
+    },
+    "b": {
+      "kicker": "Lo que debe tener",
+      "title": "Asiento profundo, respaldo alto y pistón largo"
+    },
+    "desc": "Medidas que debe tener una silla de oficina para personas altas: altura del asiento, profundidad, respaldo y carga. Silla ergonómica para teletrabajo."
+  },
+  {
+    "slug": "brazo-monitor-doble-como-elegir",
+    "board": "Oficina en casa",
+    "img": "/img/pinza-brazo-monitor.svg",
+    "a": {
+      "kicker": "Gana espacio",
+      "title": "Brazo para monitor doble: cómo elegirlo"
+    },
+    "b": {
+      "kicker": "El dato más importante",
+      "title": "El peso de cada monitor, sin la peana"
+    },
+    "desc": "Cómo elegir un brazo para dos monitores según peso, pulgadas, sujeción y compatibilidad VESA. Ideas para ordenar tu escritorio en casa."
+  },
+  {
+    "slug": "vesa-monitor-compatible-brazo",
+    "board": "Oficina en casa",
+    "img": "/img/patrones-vesa.svg",
+    "a": {
+      "kicker": "¿Qué es VESA?",
+      "title": "Cómo saber si tu monitor admite un brazo"
+    },
+    "b": {
+      "kicker": "Mídelo en un minuto",
+      "title": "75 × 75 o 100 × 100 mm, de centro a centro"
+    },
+    "desc": "Qué es el estándar VESA y cómo medir el patrón de tu monitor para saber si es compatible con un brazo o soporte de pared."
+  },
+  {
+    "slug": "postura-correcta-ordenador",
+    "board": "Ergonomía y postura",
+    "img": "/img/postura-correcta.svg",
+    "a": {
+      "kicker": "Teletrabajo sin dolor",
+      "title": "Postura correcta frente al ordenador"
+    },
+    "b": {
+      "kicker": "Las medidas clave",
+      "title": "Codos a 90° y pantalla a 50-70 cm"
+    },
+    "desc": "Cómo colocar silla, escritorio, pantalla, teclado y ratón para trabajar sin dolor de espalda ni cuello. Guía de postura con medidas para teletrabajo."
+  },
+  {
+    "slug": "oficina-en-casa-habitacion-pequena",
+    "board": "Oficina en casa",
+    "img": "/img/plano-oficina-luz.svg",
+    "a": {
+      "kicker": "Ideas de home office",
+      "title": "Oficina en casa en una habitación pequeña"
+    },
+    "b": {
+      "kicker": "El truco de la luz",
+      "title": "La pantalla, perpendicular a la ventana"
+    },
+    "desc": "Ideas para montar una oficina en casa en una habitación pequeña: dónde poner el escritorio, luz natural, medidas y cómo ganar espacio."
+  },
+  {
+    "slug": "como-elegir-escritorio-elevable",
+    "board": "Escritorios elevables",
+    "img": "/img/un-motor-dos-motores.svg",
+    "a": {
+      "kicker": "Guía completa + calculador",
+      "title": "Cómo elegir un escritorio elevable"
+    },
+    "b": {
+      "kicker": "Antes de comprar",
+      "title": "Rango, carga y motores: las 3 cifras que importan"
+    },
+    "desc": "Guía para elegir escritorio elevable: manual o eléctrico, uno o dos motores, rango de altura según tu estatura, carga, tablero, ruido y consumo. Con calculador para tu oficina en casa."
+  },
+  {
+    "slug": "reposapies-y-alfombrilla-antifatiga",
+    "board": "Ergonomía y postura",
+    "img": "/img/reposapies.svg",
+    "a": {
+      "kicker": "Accesorios baratos",
+      "title": "Reposapiés o alfombrilla antifatiga: cuál necesitas"
+    },
+    "b": {
+      "kicker": "¿Mides menos de 1,70 m?",
+      "title": "Tu escritorio es alto: la altura de reposapiés que necesitas"
+    },
+    "desc": "Cuándo necesitas un reposapiés y cuándo una alfombrilla antifatiga, con tabla de alturas de reposapiés según tu estatura y tu escritorio. Ergonomía para teletrabajo en casa."
+  }
 ]

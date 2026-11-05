@@ -3,7 +3,7 @@ title: Escritorio elevable en L o de esquina, medidas y qué mirar
 description: Cuándo merece la pena un escritorio elevable en forma de L, cuánto espacio ocupa, por qué necesita tres motores y qué alternativas hay para aprovechar una esquina.
 category: escritorios
 tipo: articulo
-orden: 9
+orden: 4
 date: 2026-10-16
 ---
 
@@ -52,8 +52,8 @@ En un escritorio en L elevable, todo el tablero sube y baja a la vez. Si quieres
 ## Lo que también importa
 
 - **Rango de altura** para tu estatura, como en cualquier escritorio elevable: consulta la [tabla de alturas](/altura-escritorio-segun-estatura).
-- **Carga máxima** frente a todo lo que vas a poner, tablero incluido. Te ayudamos a calcularlo en [cuánto peso aguanta un escritorio elevable](/peso-maximo-escritorio-elevable).
-- **Estabilidad:** las L suelen ser bastante estables gracias a la tercera pata, pero aplica lo mismo que explicamos en [por qué tiembla un escritorio elevable](/escritorio-elevable-tiembla).
+- **Carga máxima** frente a todo lo que vas a poner, tablero incluido. El calculador de [cómo elegir un escritorio elevable](/como-elegir-escritorio-elevable) te da la cifra.
+- **Estabilidad:** las L suelen ser bastante estables gracias a la tercera pata, pero si se mueve, revisa lo que explicamos en [cómo montarlo y que no tiemble](/montar-escritorio-elevable).
 
 <div class="para-quien"><div class="si"><p class="pq-t">Una L te compensa si…</p><ul><li>Usas a diario las dos alas del escritorio.</li><li>Tienes mucho equipo y necesitas superficie.</li><li>Tu esquina tiene espacio de sobra en las dos paredes.</li></ul></div><div class="no"><p class="pq-t">Mejor otra opción si…</p><ul><li>Solo quieres aprovechar la esquina.</li><li>Necesitas zonas a distinta altura.</li><li>Tienes un presupuesto ajustado.</li></ul></div></div>
 

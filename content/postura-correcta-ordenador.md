@@ -24,7 +24,7 @@ La "postura correcta" no es sentarse rígido como una estatua. Es colocar el pue
 
 ## 1. Pies y piernas
 
-Empieza por el suelo. Con la espalda apoyada en el respaldo, los pies deben quedar **planos en el suelo** y las rodillas aproximadamente a la altura de las caderas. Si al ajustar la silla a tu escritorio los pies quedan colgando, necesitas un [reposapiés](/reposapies-ergonomico-cuando-usarlo).
+Empieza por el suelo. Con la espalda apoyada en el respaldo, los pies deben quedar **planos en el suelo** y las rodillas aproximadamente a la altura de las caderas. Si al ajustar la silla a tu escritorio los pies quedan colgando, necesitas un [reposapiés](/reposapies-y-alfombrilla-antifatiga).
 
 Evita cruzar las piernas durante mucho rato y deja espacio libre bajo la mesa para poder estirarlas de vez en cuando.
 

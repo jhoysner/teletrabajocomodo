@@ -87,7 +87,7 @@ h1, h2, h3 {
 .ruler svg { display: block; width: 100%; height: 26px; }
 .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
 .results div { border-left: 3px solid var(--tape); padding-left: 10px; }
-.results strong { display: block; font-size: 1.9rem; font-stretch: 72%; font-variant-numeric: tabular-nums; line-height: 1.05; }
+.results strong { display: block; white-space: nowrap; font-size: 1.9rem; font-stretch: 72%; font-variant-numeric: tabular-nums; line-height: 1.05; }
 .results span { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.3; display: block; }
 .calc .note { font-size: 0.86rem; color: var(--ink-soft); margin: 16px 0 0; }
 
@@ -262,3 +262,43 @@ h1, h2, h3 {
 }
 
 .prose .foto-autor { display: block; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 4px solid var(--tape); }
+
+/* ---------- Calculadora: datos extra ---------- */
+.calc-extra { margin: 16px 0 0; display: grid; gap: 8px; }
+.calc-extra div { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px dashed var(--line); padding-top: 8px; }
+.calc-extra dt { font-size: 0.88rem; color: var(--ink-soft); }
+.calc-extra dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.calc-extra .tramos { font-weight: 500; font-size: 0.82rem; background: var(--tape-soft); padding: 1px 7px; border-radius: 3px; margin-left: 6px; }
+.tool { margin: 0 0 32px; }
+
+/* ---------- Calculador de escritorio elevable ---------- */
+.selector .sel-sub { color: var(--ink-soft); margin: 6px 0 0; font-size: 0.95rem; }
+.sel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 28px; margin-top: 8px; }
+.sel-grid fieldset { border: 0; padding: 0; margin: 14px 0 0; min-width: 0; }
+.sel-grid fieldset:first-child { grid-column: 1 / -1; }
+.sel-grid legend { font-weight: 650; padding: 0; margin-bottom: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.chips label { margin: 0; font-weight: 500; }
+.chips input { position: absolute; opacity: 0; pointer-events: none; }
+.chips span { display: inline-block; padding: 5px 11px; border: 1px solid var(--line); border-radius: 4px; font-size: 0.92rem; cursor: pointer; background: var(--paper); }
+.chips input:checked + span { background: var(--ink); color: #fff; border-color: var(--ink); }
+.chips input:focus-visible + span { outline: 3px solid var(--tape); outline-offset: 2px; }
+.calc .chk { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-weight: 500; }
+.chk input { accent-color: var(--blue); width: 17px; height: 17px; }
+.sel-out { margin-top: 22px; padding-top: 18px; border-top: 2px solid var(--ink); }
+.sel-results { margin-top: 0; }
+.sel-results strong { font-size: 1.7rem; }
+.sel-tipo { margin: 16px 0 0; font-size: 0.97rem; }
+.sel-models { margin-top: 14px; background: var(--office); border-radius: 5px; padding: 12px 14px; }
+.sel-mt { margin: 0 0 6px; font-weight: 650; font-size: 0.92rem; }
+.sel-models ul { list-style: none; margin: 0; padding: 0; }
+.sel-models li { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 5px 0; border-top: 1px solid var(--line); font-size: 0.93rem; }
+.sel-models li:first-child { border-top: 0; }
+.sel-models li span { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.sel-none { margin: 0; font-size: 0.92rem; color: var(--ink-soft); }
+.prose .fuentes { font-size: 0.85rem; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 32px; }
+@media (max-width: 640px) {
+  .sel-grid { grid-template-columns: 1fr; }
+  .sel-results { grid-template-columns: 1fr; }
+  .sel-results div { display: flex; align-items: baseline; gap: 10px; }
+}
